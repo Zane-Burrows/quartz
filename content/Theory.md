@@ -1,0 +1,1 @@
+>Theory - A system of ideas, principles, and explanations based on reasoning, observation, or evidence, used to explain how or why something works

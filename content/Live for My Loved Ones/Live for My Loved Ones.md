@@ -1,2 +1,0 @@
->interdependence - a state where two or more people rely on each other and influence one another's well-being
-
