@@ -7,14 +7,15 @@ I use this tool: A Journal for Your Wellbeing ([How We Feel](https://howwefeel.o
 
 ### Feelings I chase
 
-Focused - Engaged in only one idea or activity
-Accomplished - Feeling effective and successful
-Content - Feeling complete and like you are enough
-Loved - Feeling like someone cares deeply for you1`
-Inspired - Affected powerfully by something in a way that motivates you to do something
-Awe - Feeling like you are in the presence of something vast
+- Focused - Engaged in only one idea or activity
+- Accomplished - Feeling effective and successful
+- Content - Feeling complete and like you are enough
+- Loved - Feeling like someone cares deeply for you1`
+- Inspired - Affected powerfully by something in a way that motivates you to do something
+- Awe - Feeling like you are in the presence of something vast
 
-Contextual Breakdown:
+### Contextual Breakdown
+
 [[Live for Myself]]
 - Focused - During a flow state activity
 - Accomplished - After a flow state activity
