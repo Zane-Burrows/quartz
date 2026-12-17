@@ -29,4 +29,4 @@ I use this tool: A Journal for Your Wellbeing ([How We Feel](https://howwefeel.o
 [[Live for My Community]] - Inspired and Awe
 - Inspired - Learning the backstory of successful collaboration
 - Awe - Witnessing a community in harmony
-- Hence, I am in [[In Pursuit of Interdependence]]
+- Hence, I am in [[In Pursuit of Collaboration]]
