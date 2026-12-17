@@ -3,3 +3,13 @@
 1. Move and nourish my body
 2. Challenge and rest my mind
 
+### Move my body
+
+
+### Nourish my body
+
+
+### Challenge my mind
+
+
+### Rest my mind

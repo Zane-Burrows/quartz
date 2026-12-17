@@ -10,3 +10,7 @@ title: A Framework for Time
 # [[Live for My Loved Ones]]
 
 # [[Live for My Community]]
+
+---
+
+When I am lost, I [[chase a feeling]]
