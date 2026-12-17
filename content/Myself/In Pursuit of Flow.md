@@ -1,15 +1,9 @@
 >flow - a mental state of total immersion, intense focus, and effortless engagement in an activity
 
-1. Move and nourish my body
-2. Challenge and rest my mind
+### [[chase a feeling]] - Focused and Accomplished
 
-### Move my body
+- Focused - During a flow state activity
+- Accomplished - After a flow state activity
 
+Contextually this happens when I [[Live for Myself]]
 
-### Nourish my body
-
-
-### Challenge my mind
-
-
-### Rest my mind
