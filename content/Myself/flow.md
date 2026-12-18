@@ -3,6 +3,7 @@
 ### Conditions for Flow
 
 ![[A state of flow - Austin Kleon.png]]
+*Illustrated by Austin Kleon*
 
 Psychologist Mihaly Csikszentmihalyi, who named flow, described three conditions
 
