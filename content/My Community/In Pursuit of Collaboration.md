@@ -6,3 +6,7 @@
 - Awe - Witnessing a community in harmony
 
 Contextually this happens when I [[Live for My Community]]
+
+- Be a change maker in causes I find purpose
+- Explore the needs of the people
+
