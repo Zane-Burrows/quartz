@@ -7,10 +7,10 @@
 
 ### Contextually this happens when I [[Live for Myself]]
 
-- Move my bod
-- Challenge my mind
-- Nourish my body
-- Rest my mind
+- Move my body - Strength training
+- Challenge my mind - Journal
+- Nourish my body - Cooking
+- Rest my mind - Music Making
 
 ### Being present is being fully engaged
 
