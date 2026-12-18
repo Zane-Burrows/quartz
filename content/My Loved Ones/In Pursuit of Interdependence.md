@@ -7,11 +7,15 @@
 
 ### Contextually this happens when I [[Live for My Loved Ones]]
 
-Each pillar of living for my loved ones has an associated way to connect. I share within myself through self disclosure, learn about another with curiosity through open-ended questions, spend quality time through parallel play and novel experiences, and provide structured support through words of affirmation and acts of service.
+Each pillar of living for my loved ones has an associated way to connect. 
+- Share within myself through self disclosure
+- Learn about another with curiosity through open-ended questions
+- Spend quality time through parallel play and novel experiences
+- Provide structured support through words of affirmation and acts of service.
 
 ### Connection and Support
 
-I connect through Self disclosure, open-ended questions, parallel play and novel experiences. I support through. Words of affirmation and acts of service are how I support.
+I connect through self disclosure, open-ended questions, parallel play and novel experiences. I support through. I support through words of affirmation and acts of service.
 
 Each form of support relates to the [[Social Support Interaction Coding System]]. Words of affirmation are a form of Positive Emotional support, and acts of service are a form of Positive Instrumental support.
 
