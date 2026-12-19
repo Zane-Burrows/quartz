@@ -1,4 +1,3 @@
-### Contextually this happens when I [[Live for My Loved Ones]]
 
 [[In Pursuit of Interdependence]] I show curiosity for another person through open-ended questions.
 
