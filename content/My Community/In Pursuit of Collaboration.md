@@ -5,11 +5,6 @@
 - Inspired - Learning the backstory of successful collaboration
 - Awe - Witnessing a community in harmony
 
-### Contextually this happens when I [[Live for My Community]]
-
-- Be a change maker in causes I find purpose
-- Explore the needs of the people
-
 ### The spark and the fire
 
 Inspiration is lighting the spark of the fire. Awe is looking upon the fire with pride.
@@ -30,5 +25,5 @@ Explore the needs of the people
 
 ### Collaboration changes with community
 
-- Career - As a counselor, working in depth with a few people
+- Therapist - Working in depth with a few people
 - Religious community - Working in breadth, creating meaning for several people

@@ -5,14 +5,6 @@
 - Content - Quality time with a loved one
 - Loved - Supported by a loved one
 
-### Contextually this happens when I [[Live for My Loved Ones]]
-
-Each pillar of living for my loved ones has an associated way to connect. 
-- Share within myself through self disclosure
-- Learn about another with curiosity through open-ended questions
-- Spend quality time through parallel play and novel experiences
-- Provide structured support through words of affirmation and acts of service.
-
 ### Connection and Support
 
 Connection through self disclosure, open-ended questions, parallel play and novel experiences.

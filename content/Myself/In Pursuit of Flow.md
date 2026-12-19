@@ -5,14 +5,6 @@
 - Focused - During a flow state activity
 - Accomplished - After a flow state activity
 
-### Contextually this happens when I [[Live for Myself]]
-
-Each pillar of living for myself has an associated flow state activity.
-- Move my body through strength training
-- Challenge my mind through journaling
-- Nourish my body through cooking
-- Rest my mind through music making.
-
 ### Being present is being fully engaged
 
 Being present comes from engaging both my mind and body. Music acts as a tool for flow.
