@@ -4,6 +4,18 @@
 
 - Routine reduces the cognitive load of making decisions
 
+### Matching time to energy
+
+I work on deep focus work at my circadian peak, the morning
+- [Peaks](https://www.vogel.haus/peaks) is an app that visualizes an energy curve based on sleep data
+
+As a morning person, my most difficult tasks come first. My morning routine:
+- Journal
+- Walk my dog - movements wakes me up and gets [the creative juices flowing](https://www.apa.org/pubs/journals/releases/xlm-a0036577.pdf)
+- [Deep focus work](https://calnewport.com/)
+
+Later hours are for socializing: [[Live for My Loved Ones]]
+
 ### Anchor points that cue task transitions
 
 Music as a transition
