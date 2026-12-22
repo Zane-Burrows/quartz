@@ -7,5 +7,5 @@
 - Nourish my body through cooking
 - Rest my mind through music making.
 
-### Flow is protected by [[In Pursuit of Routine]]
+### Flow is protected by [[in pursuit of routine]]
 

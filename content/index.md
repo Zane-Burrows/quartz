@@ -5,12 +5,13 @@ title: A Framework for Time
 
 > intentionally - with awareness of what one is doing
 
-# [[Live for Myself]]
+# Three Core Pillars
+### [[Live for Myself]]
 
-# [[Live for My Loved Ones]]
+### [[Live for My Loved Ones]]
 
-# [[Live for My Community]]
+### [[Live for My Community]]
 
 ---
 
-When I am lost, I [[chase a feeling]]
+When I am lost, I [[chase a feeling]] while [[in pursuit of routine]]

@@ -5,7 +5,9 @@
 - Be a change maker in causes I find purpose
 - Explore the needs of the people
 
+### Therapy Community
+
+
 ### Religious Community
 
 - [[Access points in my religious community]]
-

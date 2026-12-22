@@ -14,4 +14,4 @@ Music making engages both my mind and body.
 - Journaling engages my mind while instrumental lofi occupies my body. 
 - Cooking engages both my mind and body while music fills the down time.
 
-Music both cues the beginning of the task [[In Pursuit of Routine]] and keeps my mind and body engaged.
+Music both cues the beginning of the task [[in pursuit of routine]] and keeps my mind and body engaged.
