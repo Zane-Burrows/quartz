@@ -14,4 +14,4 @@ title: A Framework for Time
 
 ---
 
-When I am lost, I [[chase a feeling]] while [[in pursuit of routine]]
+When I am lost, I [[chase a feeling]] then [[build out routine]]

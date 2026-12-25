@@ -1,17 +1,29 @@
->[[flow]] - a mental state of total immersion, intense focus, and effortless engagement in an activity
+> [[flow]] - a mental state of total immersion, intense focus, and effortless engagement in an activity
 
-### [[chase a feeling]] - Focused and Accomplished
+Welcome to In Pursuit of Flow. To live for myself is to stay in the moment, to challenge my mind, and to enjoy the time given to me.
 
-- Focused - During a flow state activity
-- Accomplished - After a flow state activity
+### Why I seek it
 
-### Being present is being fully engaged
+Without flow, I would be directed towards anxious thoughts. With it, I am here, fully focused on what is in front of me.
 
-Being present comes from engaging both my mind and body. Music acts as a tool for flow.
+### What I'm chasing: focused and accomplished
 
-Music making engages both my mind and body. 
-- Strength training engages my body while an upbeat song engages my mind. 
-- Journaling engages my mind while instrumental lofi occupies my body. 
-- Cooking engages both my mind and body while music fills the down time.
+When I [[chase a feeling]] on my own, I am looking for two: focused and accomplished.
 
-Music both cues the beginning of the task [[in pursuit of routine]] and keeps my mind and body engaged.
+I feel focused when I am journaling or learning a new song. It challenges my mind, but progress is consistent, and all of my attention is on it.
+
+I feel accomplished after a successful flow session, when I am satisfied with how much I have challenged my brain in the task.
+
+### Two roles for music
+
+**Music as the activity** is learning a new song. Making music engages my mind and body together.
+
+**Music alongside the activity** fills in what the task leaves free. An upbeat song holds my mind while I strength train, instrumental lofi occupies my body while I journal, and music fills the down time while I cook.
+
+### How I return
+
+Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Music helps cue the start of a task, part of how I live [[in pursuit of routine]].
+
+### Where this comes from
+
+- [[flow]]: Mihaly Csikszentmihalyi's conditions of clear goals, immediate feedback and a balance of challenge and skill, with an illustration by Austin Kleon

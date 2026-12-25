@@ -6,7 +6,7 @@
 
 ### A day with all three
 
-[Matching time to energy](https://zapier.com/blog/chronotype-productivity-schedule/)
+- [Matching time to energy](https://zapier.com/blog/chronotype-productivity-schedule/)
 
 **Morning: [[Live for Myself]]**
 
@@ -20,8 +20,6 @@
 - Improve administrative systems
 
 **Evening: [[Live for My Loved Ones]]**
-
-Later hours are for socializing.
 
 - Daily check-ins
 - Parallel play
