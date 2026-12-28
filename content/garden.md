@@ -17,7 +17,7 @@ stages:
     - Two Souls Meeting in the Present
   # Connections built out, and revisited at least three times
   sunset: []
-# How many times each note has been revisited, counted from December 28, 2026
+# How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 0
   build out routine: 0
