@@ -28,7 +28,7 @@ type File = QuartzComponentProps["allFiles"][number]
 const stageMeaning: Record<Stage, string> = {
   sunrise: "Mostly bullet points",
   "high noon": "Converted to prose",
-  sunset: "Connected, and revisited at least three times",
+  sunset: "Connected",
 }
 
 const SunPath = () => (
