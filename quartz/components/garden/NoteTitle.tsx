@@ -1,5 +1,4 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
-import { resolveRelative } from "../../util/path"
 import { getPillars, noteTitle, pillarsOf } from "../../util/garden"
 
 const NoteTitle: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
@@ -9,9 +8,7 @@ const NoteTitle: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps
       {pillars.length > 0 && (
         <p class="pillar-label">
           {pillars.map((pillar) => (
-            <a href={resolveRelative(fileData.slug!, pillar.slug)} data-accent={pillar.key}>
-              {pillar.name}
-            </a>
+            <span data-accent={pillar.key}>{pillar.name}</span>
           ))}
         </p>
       )}

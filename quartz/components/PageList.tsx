@@ -1,3 +1,4 @@
+import { isPillarTag } from "../util/garden"
 import { FullSlug, isFolderPath, resolveRelative } from "../util/path"
 import { QuartzPluginData } from "../plugins/vfile"
 import { Date, getDate } from "./Date"
@@ -68,7 +69,7 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
     <ul class="section-ul">
       {list.map((page) => {
         const title = page.frontmatter?.title
-        const tags = page.frontmatter?.tags ?? []
+        const tags = (page.frontmatter?.tags ?? []).filter((tag) => !isPillarTag(tag))
 
         return (
           <li class="section-li">

@@ -117,7 +117,8 @@ function labelledLists(f?: File): { label: Element; items: string[] }[] {
 }
 
 const linkedSlugs = (node: Element) =>
-  findAll(node, "a").flatMap((a) =>
+  // Pillar tags are plain spans, everything else is a link.
+  [...findAll(node, "a"), ...findAll(node, "span")].flatMap((a) =>
     typeof a.properties["data-slug"] === "string" ? [a.properties["data-slug"]] : [],
   )
 

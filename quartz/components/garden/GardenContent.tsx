@@ -104,9 +104,7 @@ const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
           {getDay(allFiles).map(({ pillar, time }) => (
             <li data-accent={pillar.key}>
               {time && <p class="pillar-label">{time}</p>}
-              <h3>
-                <a href={resolveRelative(from, pillar.slug)}>{pillar.name}</a>
-              </h3>
+              <h3>{pillar.name}</h3>
               <ul>
                 {notes
                   .filter((note) => pillarsOf(note, [pillar]).length > 0)

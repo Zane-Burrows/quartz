@@ -1,7 +1,7 @@
 import { Root } from "hast"
 import { visit } from "unist-util-visit"
 import { QuartzTransformerPlugin } from "../types"
-import { tagName } from "../../util/garden"
+import { isPillarTag, tagName } from "../../util/garden"
 import { FullSlug, simplifySlug } from "../../util/path"
 
 /** Names tags in words, and shows links to notes that don't exist yet as faded text. Must run after CrawlLinks. */
@@ -15,7 +15,13 @@ export const UnplantedLinks: QuartzTransformerPlugin = () => ({
           const slug = node.properties?.["data-slug"]
           if (node.tagName !== "a" || typeof slug !== "string") return
           if (slug.startsWith("tags/")) {
-            node.children = [{ type: "text", value: tagName(slug.slice("tags/".length)) }]
+            const tag = slug.slice("tags/".length)
+            node.children = [{ type: "text", value: tagName(tag) }]
+            // Pillars are labels, not places to go.
+            if (isPillarTag(tag)) {
+              node.tagName = "span"
+              node.properties = { "data-slug": slug }
+            }
             return
           }
           if (planted.has(simplifySlug(slug as FullSlug))) return
