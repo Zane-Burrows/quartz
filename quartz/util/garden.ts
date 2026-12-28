@@ -143,9 +143,11 @@ export const feelingsOf = (f: File, files: File[]) =>
 /** Pillars in the order of the day, each with its time. Pillars without a time come last. */
 export function getDay(files: File[]): { pillar: Pillar; time?: string }[] {
   const pillars = getPillars(files)
-  const timed = labelledLists(bySlug(files, ROUTINE)).flatMap(({ label }) => {
-    const pillar = pillars.find((p) => linkedSlugs(label).includes(p.slug))
-    return pillar ? [{ pillar, time: text(label).split(":")[0].trim() }] : []
+  const routine = bySlug(files, ROUTINE)?.htmlAst
+  const timed = (routine ? findAll(routine, "p") : []).flatMap((line) => {
+    const [time, name] = text(line).split(":")
+    const pillar = pillars.find((p) => p.name === name?.trim())
+    return pillar ? [{ pillar, time: time.trim() }] : []
   })
   const rest = pillars.filter((p) => !timed.some((t) => t.pillar === p))
   return [...timed, ...rest.map((pillar) => ({ pillar }))]

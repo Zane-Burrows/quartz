@@ -3,7 +3,6 @@ title: The Garden
 stages:
   # Mostly bullet points
   sunrise:
-    - build out routine
     - chase a feeling
     - flow
     - In Pursuit of Collaboration
@@ -12,6 +11,7 @@ stages:
   # Converted to prose
   high noon:
     - Access points in my religious community
+    - build out routine
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Two Souls Meeting in the Present
@@ -21,7 +21,7 @@ stages:
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 0
-  build out routine: 0
+  build out routine: 1
   chase a feeling: 0
   flow: 0
   In Pursuit of Collaboration: 0
