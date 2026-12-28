@@ -9,13 +9,4 @@ start:
 
 > intentionally - with awareness of what one is doing
 
-# Three Core Pillars
-### #live-for-myself
-
-### #live-for-my-loved-ones
-
-### #live-for-my-community
-
----
-
 When I am lost, I [[chase a feeling]] then [[build out routine]]

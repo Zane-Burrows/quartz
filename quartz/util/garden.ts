@@ -6,14 +6,12 @@ import { FullSlug } from "./path"
  * Everything the garden pages show is read from the notes themselves:
  *  - pillars:  the "live-for-..." tags on the notes
  *  - feelings: the lists in "chase a feeling"
- *  - time of day: the "Morning: #live-for-myself" lines in "build out routine"
  *  - growth:   `stages` in the frontmatter of garden.md (or `stage` in a note)
  *  - starting points: `start` in the frontmatter of index.md
  */
 
 export const GARDEN = "garden" as FullSlug
 const FEELINGS = "chase-a-feeling"
-const ROUTINE = "build-out-routine"
 
 export const STAGES = ["sunrise", "high noon", "sunset"] as const
 export type Stage = (typeof STAGES)[number]
@@ -64,10 +62,10 @@ export function tagName(tag: string): string {
   return words.map((w) => (w === "for" ? w : capitalize(w))).join(" ")
 }
 
-/** Every "live-for-..." tag, in the order the home page mentions them. */
+/** Every "live-for-..." tag, in the order "chase a feeling" mentions them. */
 export function getPillars(files: File[]): Pillar[] {
-  const home = bySlug(files, "index")
-  const tags = [home, ...files].flatMap((f) => f?.frontmatter?.tags ?? []).filter(isPillarTag)
+  const first = bySlug(files, FEELINGS)
+  const tags = [first, ...files].flatMap((f) => f?.frontmatter?.tags ?? []).filter(isPillarTag)
   return [...new Set(tags)].map((tag) => ({
     key: tag,
     name: tagName(tag),
@@ -139,19 +137,6 @@ export const feelingsOf = (f: File, files: File[]) =>
   getFeelings(files)
     .filter((feeling) => feeling.notes.includes(f.slug!))
     .map((feeling) => feeling.name)
-
-/** Pillars in the order of the day, each with its time. Pillars without a time come last. */
-export function getDay(files: File[]): { pillar: Pillar; time?: string }[] {
-  const pillars = getPillars(files)
-  const routine = bySlug(files, ROUTINE)?.htmlAst
-  const timed = (routine ? findAll(routine, "p") : []).flatMap((line) => {
-    const [time, name] = text(line).split(":")
-    const pillar = pillars.find((p) => p.name === name?.trim())
-    return pillar ? [{ pillar, time: time.trim() }] : []
-  })
-  const rest = pillars.filter((p) => !timed.some((t) => t.pillar === p))
-  return [...timed, ...rest.map((pillar) => ({ pillar }))]
-}
 
 /** The first line of a note, without the "term - " that opens a definition. */
 export function getExcerpt(f: File): string {

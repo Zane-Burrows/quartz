@@ -5,19 +5,7 @@ import ContentConstructor from "../pages/Content"
 import { getDate } from "../Date"
 import { htmlToJsx } from "../../util/jsx"
 import { resolveRelative } from "../../util/path"
-import {
-  GARDEN,
-  STAGES,
-  Stage,
-  byTitle,
-  bySlug,
-  getDay,
-  getPillars,
-  isNote,
-  noteTitle,
-  pillarsOf,
-  text,
-} from "../../util/garden"
+import { GARDEN, STAGES, Stage, byTitle, bySlug, getPillars, isNote, text } from "../../util/garden"
 import { NoteCard, stageName } from "./shared"
 // @ts-ignore
 import script from "../scripts/garden.inline"
@@ -56,18 +44,15 @@ const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
   const jsx = (children: Root["children"]) =>
     htmlToJsx(fileData.filePath!, { type: "root", children } as Root) as ComponentChildren
 
-  const [heading, pillarHeading] = nodes.filter((n) => n.tagName === "h1")
+  const heading = nodes.find((n) => n.tagName === "h1")
   const definition = nodes.find((n) => n.tagName === "blockquote")
   const paragraphs = nodes.filter((n) => n.tagName === "p")
   const closing = paragraphs[paragraphs.length - 1]
 
-  const pillars = getPillars(allFiles)
   const notes = allFiles.filter(isNote)
-  const isPillarLink = (n: Element) =>
-    /^h[2-6]$/.test(n.tagName) && pillars.some((p) => p.name === text(n).trim())
   // Anything else written in index.md still appears, below the parts with a set place.
-  const placed = [heading, pillarHeading, definition, closing]
-  const rest = nodes.filter((n) => !placed.includes(n) && !isPillarLink(n) && n.tagName !== "hr")
+  const placed = [heading, definition, closing]
+  const rest = nodes.filter((n) => !placed.includes(n) && n.tagName !== "hr")
 
   const picks = ((fileData.frontmatter?.start ?? []) as string[]).flatMap<File>(
     (title) => byTitle(allFiles, String(title)) ?? [],
@@ -96,27 +81,6 @@ const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
           </a>
         </section>
       )}
-
-      <section class="pillars">
-        <h2>{pillarHeading ? text(pillarHeading) : "Pillars"}</h2>
-        <ul>
-          {getDay(allFiles).map(({ pillar, time }) => (
-            <li data-accent={pillar.key}>
-              {time && <p class="pillar-label">{time}</p>}
-              <h3>{pillar.name}</h3>
-              <ul>
-                {notes
-                  .filter((note) => pillarsOf(note, [pillar]).length > 0)
-                  .map((note) => (
-                    <li>
-                      <a href={resolveRelative(from, note.slug!)}>{noteTitle(note)}</a>
-                    </li>
-                  ))}
-              </ul>
-            </li>
-          ))}
-        </ul>
-      </section>
 
       {rest.length > 0 && <section class="more">{jsx(rest)}</section>}
       {closing && <section class="closing">{jsx([closing])}</section>}
