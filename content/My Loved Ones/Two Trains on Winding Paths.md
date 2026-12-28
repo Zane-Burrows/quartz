@@ -8,8 +8,8 @@ My childhood best friend and I are two trains, each on our own path. The paths c
 
 The nodes are our shared history.
 
-- 2011 - We met
-- November 24, 2018 - We became best friends
+- 2011 - We met in elementary school
+- November 24, 2018 - We became best friends in high school
 
 That day, we went on a hike with another good friend. It marked a shift in our closeness, like the circles moving closer together in the [Inclusion of Other in the Self scale](https://doi.org/10.1037/0022-3514.63.4.596).
 
