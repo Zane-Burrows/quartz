@@ -21,7 +21,7 @@ const lightAcademia = {
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "A Framework for Time",
+    pageTitle: "Burrows Notes",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,

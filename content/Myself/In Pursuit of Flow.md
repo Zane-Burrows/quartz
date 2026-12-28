@@ -22,7 +22,7 @@ I feel accomplished after a successful flow session, when I am satisfied with ho
 
 ### How I return
 
-Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Music helps cue the start of a task, part of how I live [[build out routine|in pursuit of routine]].
+Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Music helps cue the start of a task, part of how I [[build out routine]].
 
 ### Where this comes from
 
