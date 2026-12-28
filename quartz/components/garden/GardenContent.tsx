@@ -12,7 +12,6 @@ import {
   byTitle,
   bySlug,
   getDay,
-  getFeelings,
   getPillars,
   isNote,
   noteTitle,
@@ -152,11 +151,6 @@ const Garden = ({ fileData, tree, allFiles, cfg }: QuartzComponentProps) => {
           options={getPillars(allFiles).map((p) => [p.key, p.name])}
         />
         <Filter name="stage" label="Growth" options={STAGES.map((s) => [s, stageName(s)])} />
-        <Filter
-          name="feelings"
-          label="Chasing"
-          options={getFeelings(allFiles).map((f) => [f.name, f.name])}
-        />
         <p class="count" role="status">
           {notes.length} notes
         </p>

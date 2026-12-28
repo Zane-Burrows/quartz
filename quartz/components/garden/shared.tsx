@@ -2,7 +2,6 @@ import { QuartzPluginData } from "../../plugins/vfile"
 import { FullSlug, resolveRelative } from "../../util/path"
 import {
   Stage,
-  feelingsOf,
   getExcerpt,
   getPillars,
   getStage,
@@ -49,7 +48,6 @@ export const NoteCard = ({ from, note, allFiles }: NoteCardProps) => {
         .map((p) => p.key)
         .join("|")}
       data-stage={stage}
-      data-feelings={feelingsOf(note, allFiles).join("|")}
     >
       <p class="pillar-label">{label}</p>
       <h3>
