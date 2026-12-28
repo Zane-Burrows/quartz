@@ -24,6 +24,6 @@ Now we are long distance, across the country from each other. The nodes flex to 
 
 Almost immediately after seeing each other, it feels as if nothing has changed.
 
-We are great intellectual partners, like [Hillel the Elder](https://en.wikipedia.org/wiki/Hillel_the_Elder) and [Shammai](https://en.wikipedia.org/wiki/Shammai), since we trust that we can question each other's beliefs on the world.
+We are great intellectual partners, like Hillel the Elder and Shammai, since we trust that we can question each other's beliefs on the world.
 
 This is one way I live [[In Pursuit of Interdependence]].
