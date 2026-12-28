@@ -74,7 +74,7 @@ const config: QuartzConfig = {
       Plugin.ComponentResources(),
       Plugin.ContentPage({ pageBody: Component.GardenContent() }),
       Plugin.FolderPage(),
-      Plugin.TagPage(),
+      Plugin.TagPage({ pageBody: Component.TagDirectory() }),
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,

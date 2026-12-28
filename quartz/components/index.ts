@@ -29,6 +29,7 @@ import NoteTitle from "./garden/NoteTitle"
 import AboutNote from "./garden/AboutNote"
 import LinkedFrom from "./garden/LinkedFrom"
 import GardenFooter from "./garden/GardenFooter"
+import TagDirectory from "./garden/TagDirectory"
 import GardenContent from "./garden/GardenContent"
 
 export {
@@ -63,4 +64,5 @@ export {
   LinkedFrom,
   GardenFooter,
   GardenContent,
+  TagDirectory,
 }

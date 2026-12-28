@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-community
+---
 > collaboration - the process of two or more people sharing knowledge to create something
 
 ### [[chase a feeling]] - Inspired and Awe

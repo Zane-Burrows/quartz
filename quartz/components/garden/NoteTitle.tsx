@@ -1,15 +1,18 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
 import { resolveRelative } from "../../util/path"
-import { getPillars, noteTitle, pillarOf } from "../../util/garden"
+import { getPillars, noteTitle, pillarsOf } from "../../util/garden"
 
 const NoteTitle: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
-  const pillar = pillarOf(fileData, getPillars(allFiles))
-  const showPillar = pillar && pillar.slug !== fileData.slug
+  const pillars = pillarsOf(fileData, getPillars(allFiles))
   return (
-    <div class="note-title" data-pillar={pillar?.key}>
-      {showPillar && (
+    <div class="note-title">
+      {pillars.length > 0 && (
         <p class="pillar-label">
-          <a href={resolveRelative(fileData.slug!, pillar.slug)}>{pillar.name}</a>
+          {pillars.map((pillar) => (
+            <a href={resolveRelative(fileData.slug!, pillar.slug)} data-accent={pillar.key}>
+              {pillar.name}
+            </a>
+          ))}
         </p>
       )}
       <h1>{noteTitle(fileData)}</h1>

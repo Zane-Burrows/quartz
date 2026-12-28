@@ -3,6 +3,8 @@ import { simplifySlug } from "../../util/path"
 import { NoteCard } from "./shared"
 
 const LinkedFrom: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
+  // Tag pages already list their notes.
+  if (fileData.slug!.startsWith("tags/")) return null
   const slug = simplifySlug(fileData.slug!)
   const notes = allFiles.filter(
     (f) => f.slug !== "index" && f.slug !== fileData.slug && f.links?.includes(slug),

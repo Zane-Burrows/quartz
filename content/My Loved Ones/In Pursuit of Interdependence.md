@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-loved-ones
+---
 > interdependence - a state where two or more people rely on each other and influence one another's well-being
 
 Welcome to In Pursuit of Interdependence. To live for my loved ones is to rely on them, to let them rely on me, and to remember that how one of us is doing touches the other.

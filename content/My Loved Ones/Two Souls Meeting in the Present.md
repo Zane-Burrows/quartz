@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-loved-ones
+---
 My partner is past-oriented and I am future-oriented. Together, we help each other stay present.
 
 ### What she gives me

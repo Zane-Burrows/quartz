@@ -21,16 +21,16 @@
   --small: 1.1875rem;
 }
 
-[data-pillar="Myself"] {
+[data-accent="live-for-myself"] {
   --accent: var(--myself);
 }
-[data-pillar="My-Loved-Ones"] {
+[data-accent="live-for-my-loved-ones"] {
   --accent: var(--loved-ones);
 }
-[data-pillar="My-Community"] {
+[data-accent="live-for-my-community"] {
   --accent: var(--community);
 }
-[data-pillar="all"] {
+[data-accent="all"] {
   --accent: var(--dark);
 }
 
@@ -163,6 +163,10 @@ button:focus-visible {
   }
 }
 
+a.internal.tag-link::before {
+  content: none;
+}
+
 .pillar-label {
   margin: 0 0 1.1rem;
   font-size: var(--small);
@@ -171,7 +175,9 @@ button:focus-visible {
   color: var(--accent);
 
   & a {
-    color: inherit;
+    display: inline-block;
+    margin-right: 1.25rem;
+    color: var(--accent);
   }
   & a:hover {
     text-decoration: underline;
@@ -719,6 +725,126 @@ article {
     & button {
       color: var(--secondary);
       text-decoration-color: currentColor;
+    }
+  }
+}
+
+/* =========================
+   Tag directories
+========================= */
+
+.page > #quartz-body .center:has(> .directory) > .page-header > .popover-hint {
+  grid-column: wide;
+}
+.page > #quartz-body .center > .directory {
+  grid-column: wide;
+}
+
+.directory {
+  & .count {
+    margin: 0 0 0.75rem;
+    font-size: var(--small);
+    color: var(--gray);
+  }
+  & table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 1.25rem;
+    line-height: 1.4;
+  }
+  & tr {
+    border-bottom: 1px solid var(--lightgray);
+  }
+  & thead {
+    background: var(--surface);
+    border-top: 2px solid var(--gold);
+  }
+  & tbody tr:hover {
+    background: var(--surface);
+  }
+  & th,
+  & td {
+    padding: 0.9rem 1rem;
+    border: none;
+    font-weight: 400;
+    text-align: left;
+    vertical-align: baseline;
+  }
+  & thead th {
+    padding-block: 0.35rem;
+  }
+  & th:first-child {
+    width: 45%;
+  }
+  & td:last-child {
+    white-space: nowrap;
+  }
+  & button {
+    min-height: 2.5rem;
+    padding: 0;
+    background: none;
+    border: none;
+    font: italic 400 var(--small) / 1.4 var(--bodyFont);
+    color: var(--gray);
+    cursor: pointer;
+
+    &:hover {
+      color: var(--secondary);
+    }
+  }
+  & [aria-sort] button {
+    color: var(--dark);
+  }
+  & [aria-sort="ascending"] button::after {
+    content: " ↑";
+  }
+  & [aria-sort="descending"] button::after {
+    content: " ↓";
+  }
+  & tbody a {
+    font-weight: 500;
+    color: var(--secondary);
+
+    &:hover {
+      text-decoration: underline 1px;
+      text-underline-offset: 0.18em;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .directory {
+    & thead tr {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0 1.25rem;
+      padding: 0 1rem;
+    }
+    & thead th,
+    & th:first-child {
+      width: auto;
+    }
+    & thead th {
+      padding: 0;
+    }
+    & tbody tr {
+      display: block;
+      padding: 1rem;
+    }
+    & tbody th,
+    & td {
+      display: flex;
+      padding: 0.15rem 0;
+    }
+    & td:empty {
+      display: none;
+    }
+    & td::before {
+      content: attr(data-label);
+      flex: 0 0 7rem;
+      font-size: var(--small);
+      font-style: italic;
+      color: var(--gray);
     }
   }
 }

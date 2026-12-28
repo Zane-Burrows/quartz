@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-loved-ones
+---
 
 [[In Pursuit of Interdependence]] I show curiosity for another person through open-ended questions.
 

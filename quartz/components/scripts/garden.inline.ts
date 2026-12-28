@@ -14,8 +14,6 @@ document.addEventListener("nav", () => {
       const matches = chosen.every((b) => {
         const name = b.closest<HTMLElement>("[data-filter]")!.dataset.filter!
         const value = card.dataset[name] ?? ""
-        // Notes outside the pillar folders belong to all three pillars.
-        if (name === "pillar" && value === "all") return true
         return value.split("|").includes(b.value)
       })
       card.hidden = !matches

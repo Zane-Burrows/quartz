@@ -1,12 +1,12 @@
 import { Element, ElementContent, Root, RootContent } from "hast"
 import { QuartzPluginData } from "../plugins/vfile"
-import { FullSlug, simplifySlug } from "./path"
+import { FullSlug } from "./path"
 
 /**
  * Everything the garden pages show is read from the notes themselves:
- *  - pillars:  the folders, plus the "Live for ..." note inside each one
+ *  - pillars:  the "live-for-..." tags on the notes
  *  - feelings: the lists in "chase a feeling"
- *  - time of day: the "Morning: [[Live for Myself]]" lines in "build out routine"
+ *  - time of day: the "Morning: #live-for-myself" lines in "build out routine"
  *  - growth:   `stages` in the frontmatter of garden.md (or `stage` in a note)
  *  - starting points: `start` in the frontmatter of index.md
  */
@@ -53,26 +53,45 @@ export const byTitle = (files: File[], title: string) =>
   files.find((f) => normalize(f.frontmatter?.title ?? "") === normalize(title))
 
 const isFolderIndex = (f: File) => f.slug!.endsWith("/index")
-const isPillarPage = (f: File) => /^[^/]+\/Live-for-[^/]+$/.test(f.slug!)
 
-export function getPillars(files: File[]): Pillar[] {
-  const order = (bySlug(files, "index")?.links ?? []) as string[]
-  const rank = (f: File) => {
-    const i = order.indexOf(simplifySlug(f.slug!))
-    return i < 0 ? order.length : i
-  }
-  return files
-    .filter(isPillarPage)
-    .sort((a, b) => rank(a) - rank(b))
-    .map((f) => ({ key: f.slug!.split("/")[0], name: noteTitle(f), slug: f.slug! }))
+const PILLAR_TAG = "live-for-"
+export const isPillarTag = (tag: string) => tag.startsWith(PILLAR_TAG)
+
+/** "live-for-my-loved-ones" becomes "Live for My Loved Ones"; other tags just lose their dashes. */
+export function tagName(tag: string): string {
+  const words = tag.split("-")
+  if (!isPillarTag(tag)) return capitalize(words.join(" "))
+  return words.map((w) => (w === "for" ? w : capitalize(w))).join(" ")
 }
 
-export const pillarOf = (f: File, pillars: Pillar[]) =>
-  pillars.find((p) => f.slug!.startsWith(p.key + "/"))
+/** Every "live-for-..." tag, in the order the home page mentions them. */
+export function getPillars(files: File[]): Pillar[] {
+  const home = bySlug(files, "index")
+  const tags = [home, ...files].flatMap((f) => f?.frontmatter?.tags ?? []).filter(isPillarTag)
+  return [...new Set(tags)].map((tag) => ({
+    key: tag,
+    name: tagName(tag),
+    slug: `tags/${tag}` as FullSlug,
+  }))
+}
 
-/** A growing note, as opposed to the home page, the garden index and the pillar pages. */
-export const isNote = (f: File) =>
-  f.slug !== "index" && f.slug !== GARDEN && !isFolderIndex(f) && !isPillarPage(f)
+export const pillarsOf = (f: File, pillars: Pillar[]) =>
+  pillars.filter((p) => f.frontmatter?.tags?.includes(p.key))
+
+/** What to call a note's pillars, and which accent color to use for them. */
+export function pillarLabel(f: File, pillars: Pillar[]): { label: string; accent: string } {
+  const own = pillarsOf(f, pillars)
+  return {
+    label:
+      own.length > 1 && own.length === pillars.length
+        ? "All three pillars"
+        : own.map((p) => p.name).join(", "),
+    accent: own.length === 1 ? own[0].key : "all",
+  }
+}
+
+/** A growing note, as opposed to the home page and the garden index. */
+export const isNote = (f: File) => f.slug !== "index" && f.slug !== GARDEN && !isFolderIndex(f)
 
 export function getStage(f: File, files: File[]): Stage | undefined {
   const own = normalize(String(f.frontmatter?.stage ?? ""))

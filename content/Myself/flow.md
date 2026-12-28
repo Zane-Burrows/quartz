@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-myself
+---
 [[flow]] - a mental state of total immersion, intense focus, and effortless engagement in an activity
 
 ### Conditions for Flow

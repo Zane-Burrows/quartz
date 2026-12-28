@@ -11,6 +11,7 @@ import { TagContent } from "../../components"
 import { write } from "./helpers"
 import { i18n, TRANSLATIONS } from "../../i18n"
 import { BuildCtx } from "../../util/ctx"
+import { tagName } from "../../util/garden"
 import { StaticResources } from "../../util/resources"
 
 interface TagPageOptions extends FullPageLayout {
@@ -31,10 +32,7 @@ function computeTagInfo(
 
   const tagDescriptions: Record<string, ProcessedContent> = Object.fromEntries(
     [...tags].map((tag) => {
-      const title =
-        tag === "index"
-          ? i18n(locale).pages.tagContent.tagIndex
-          : `${i18n(locale).pages.tagContent.tag}: ${tag}`
+      const title = tag === "index" ? i18n(locale).pages.tagContent.tagIndex : tagName(tag)
       return [
         tag,
         defaultProcessedContent({

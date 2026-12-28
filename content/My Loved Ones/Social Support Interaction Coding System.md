@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-loved-ones
+---
 Developed by Thomas Bradbury and Lauri Pasch (1992)
 
 Positive Emotional

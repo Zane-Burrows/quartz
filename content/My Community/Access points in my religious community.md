@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-my-community
+---
 > access point - a way into a community through which a person finds meaning
 
 > barrier to entry - what makes it hard for a newcomer to join in

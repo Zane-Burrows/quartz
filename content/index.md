@@ -10,11 +10,11 @@ start:
 > intentionally - with awareness of what one is doing
 
 # Three Core Pillars
-### [[Live for Myself]]
+### #live-for-myself
 
-### [[Live for My Loved Ones]]
+### #live-for-my-loved-ones
 
-### [[Live for My Community]]
+### #live-for-my-community
 
 ---
 

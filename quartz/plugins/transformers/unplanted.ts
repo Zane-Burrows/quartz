@@ -1,9 +1,10 @@
 import { Root } from "hast"
 import { visit } from "unist-util-visit"
 import { QuartzTransformerPlugin } from "../types"
+import { tagName } from "../../util/garden"
 import { FullSlug, simplifySlug } from "../../util/path"
 
-/** Shows links to notes that don't exist yet as faded text. Must run after CrawlLinks. */
+/** Names tags in words, and shows links to notes that don't exist yet as faded text. Must run after CrawlLinks. */
 export const UnplantedLinks: QuartzTransformerPlugin = () => ({
   name: "UnplantedLinks",
   htmlPlugins(ctx) {
@@ -13,7 +14,11 @@ export const UnplantedLinks: QuartzTransformerPlugin = () => ({
         visit(tree, "element", (node) => {
           const slug = node.properties?.["data-slug"]
           if (node.tagName !== "a" || typeof slug !== "string") return
-          if (planted.has(simplifySlug(slug as FullSlug)) || slug.startsWith("tags/")) return
+          if (slug.startsWith("tags/")) {
+            node.children = [{ type: "text", value: tagName(slug.slice("tags/".length)) }]
+            return
+          }
+          if (planted.has(simplifySlug(slug as FullSlug))) return
           node.tagName = "span"
           node.properties = { className: ["unplanted"], title: "This note isn't written yet" }
         })

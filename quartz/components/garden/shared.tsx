@@ -7,7 +7,8 @@ import {
   getPillars,
   getStage,
   noteTitle,
-  pillarOf,
+  pillarLabel,
+  pillarsOf,
 } from "../../util/garden"
 
 // Where the sun stands above the horizon at each stage.
@@ -37,16 +38,20 @@ interface NoteCardProps {
 }
 
 export const NoteCard = ({ from, note, allFiles }: NoteCardProps) => {
-  const pillar = pillarOf(note, getPillars(allFiles))
+  const pillars = getPillars(allFiles)
+  const { label, accent } = pillarLabel(note, pillars)
   const stage = getStage(note, allFiles)
   return (
     <li
       class="note-card"
-      data-pillar={pillar?.key ?? "all"}
+      data-accent={accent}
+      data-pillar={pillarsOf(note, pillars)
+        .map((p) => p.key)
+        .join("|")}
       data-stage={stage}
       data-feelings={feelingsOf(note, allFiles).join("|")}
     >
-      <p class="pillar-label">{pillar?.name ?? "All three pillars"}</p>
+      <p class="pillar-label">{label}</p>
       <h3>
         <a href={resolveRelative(from, note.slug!)}>{noteTitle(note)}</a>
       </h3>

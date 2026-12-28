@@ -1,3 +1,7 @@
+---
+tags:
+  - live-for-myself
+---
 > [[flow]] - a mental state of total immersion, intense focus, and effortless engagement in an activity
 
 Welcome to In Pursuit of Flow. To live for myself is to stay in the moment, to challenge my mind, and to enjoy the time given to me.

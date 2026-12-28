@@ -8,18 +8,18 @@
 
 - [Matching time to energy](https://zapier.com/blog/chronotype-productivity-schedule/)
 
-**Morning: [[Live for Myself]]**
+**Morning: #live-for-myself**
 
 - Journal
 - Walk my dog
 - Deep focus work
 
-**Mid-day: [[Live for My Community]]**
+**Mid-day: #live-for-my-community**
 
 - Education to become a better counselor
 - Improve administrative systems
 
-**Evening: [[Live for My Loved Ones]]**
+**Evening: #live-for-my-loved-ones**
 
 - Daily check-ins
 - Parallel play

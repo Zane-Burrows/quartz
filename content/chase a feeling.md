@@ -8,17 +8,17 @@ I use this tool: A Journal for Your Wellbeing ([How We Feel](https://howwefeel.o
 
 ### When something is off, I realign
 
-**[[Live for Myself]]** → [[In Pursuit of Flow]]
+**#live-for-myself** → [[In Pursuit of Flow]]
 
 - Focused - Engaged in only one idea or activity
 - Accomplished - Feeling effective and successful
 
-**[[Live for My Loved Ones]]** → [[In Pursuit of Interdependence]]
+**#live-for-my-loved-ones** → [[In Pursuit of Interdependence]]
 
 - Content - Feeling complete and like you are enough
 - Loved - Feeling like someone cares deeply for you
 
-**[[Live for My Community]]** → [[In Pursuit of Collaboration]]
+**#live-for-my-community** → [[In Pursuit of Collaboration]]
 
 - Inspired - Affected powerfully by something in a way that motivates you to do something
 - Awe - Feeling like you are in the presence of something vast

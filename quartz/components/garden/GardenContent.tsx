@@ -16,7 +16,7 @@ import {
   getPillars,
   isNote,
   noteTitle,
-  pillarOf,
+  pillarsOf,
   text,
 } from "../../util/garden"
 import { NoteCard, stageName } from "./shared"
@@ -102,14 +102,14 @@ const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
         <h2>{pillarHeading ? text(pillarHeading) : "Pillars"}</h2>
         <ul>
           {getDay(allFiles).map(({ pillar, time }) => (
-            <li data-pillar={pillar.key}>
+            <li data-accent={pillar.key}>
               {time && <p class="pillar-label">{time}</p>}
               <h3>
                 <a href={resolveRelative(from, pillar.slug)}>{pillar.name}</a>
               </h3>
               <ul>
                 {notes
-                  .filter((note) => pillarOf(note, pillars)?.key === pillar.key)
+                  .filter((note) => pillarsOf(note, [pillar]).length > 0)
                   .map((note) => (
                     <li>
                       <a href={resolveRelative(from, note.slug!)}>{noteTitle(note)}</a>
