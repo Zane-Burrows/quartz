@@ -225,8 +225,22 @@ article {
       color: var(--dark);
     }
   }
-  & a.external .external-icon {
-    display: none;
+  // Links that leave the garden are gold with an outward arrow.
+  & a.external {
+    --link: var(--myself);
+    color: var(--link);
+
+    &:hover {
+      --link: var(--dark);
+    }
+    & .external-icon {
+      height: 0.55em;
+      margin: 0 0 0.35em 0.25em;
+
+      & > path {
+        fill: var(--link);
+      }
+    }
   }
   & a[role="anchor"] {
     display: none;
