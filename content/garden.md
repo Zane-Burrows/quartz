@@ -15,6 +15,7 @@ stages:
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Two Souls Meeting in the Present
+    - Two Trains on Winding Paths
   # Connections built out, and revisited at least three times
   sunset: []
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
@@ -29,6 +30,7 @@ revisited:
   Learn about another with curiosity through open-ended questions: 0
   Social Support Interaction Coding System: 0
   Two Souls Meeting in the Present: 0
+  Two Trains on Winding Paths: 0
 ---
 
 Notes on living intentionally, still growing.

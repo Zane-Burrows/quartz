@@ -12,6 +12,8 @@ Relying on another is like lighting a fire, an analogy that comes from [The Gold
 
 When my flame is low, someone else's can keep the fire alight. When another's flame is low, I can offer my quiet presence, reassurance or resources.
 
+My childhood best friend and I rely on each other from separate paths, like two trains connected by nodes that flex: [[Two Trains on Winding Paths]].
+
 This closeness reaches into community too, and into how I hope to live [[In Pursuit of Collaboration]].
 
 ### What I'm chasing: content and loved
