@@ -1,0 +1,34 @@
+---
+title: The Garden
+stages:
+  # Mostly bullet points
+  sunrise:
+    - build out routine
+    - chase a feeling
+    - flow
+    - In Pursuit of Collaboration
+    - Learn about another with curiosity through open-ended questions
+    - Social Support Interaction Coding System
+  # Converted to prose
+  high noon:
+    - Access points in my religious community
+    - In Pursuit of Flow
+    - In Pursuit of Interdependence
+    - Two Souls Meeting in the Present
+  # Connections built out, and revisited at least three times
+  sunset: []
+# How many times each note has been revisited, counted from December 28, 2026
+revisited:
+  Access points in my religious community: 0
+  build out routine: 0
+  chase a feeling: 0
+  flow: 0
+  In Pursuit of Collaboration: 0
+  In Pursuit of Flow: 0
+  In Pursuit of Interdependence: 0
+  Learn about another with curiosity through open-ended questions: 0
+  Social Support Interaction Coding System: 0
+  Two Souls Meeting in the Present: 0
+---
+
+Notes on living intentionally, still growing.

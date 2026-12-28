@@ -24,6 +24,13 @@ import Comments from "./Comments"
 import Flex from "./Flex"
 import ConditionalRender from "./ConditionalRender"
 
+import SiteNav from "./garden/SiteNav"
+import NoteTitle from "./garden/NoteTitle"
+import AboutNote from "./garden/AboutNote"
+import LinkedFrom from "./garden/LinkedFrom"
+import GardenFooter from "./garden/GardenFooter"
+import GardenContent from "./garden/GardenContent"
+
 export {
   ArticleTitle,
   Content,
@@ -50,4 +57,10 @@ export {
   Comments,
   Flex,
   ConditionalRender,
+  SiteNav,
+  NoteTitle,
+  AboutNote,
+  LinkedFrom,
+  GardenFooter,
+  GardenContent,
 }

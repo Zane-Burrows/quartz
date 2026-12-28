@@ -1,79 +1,832 @@
 @use "./base.scss";
 
 /* =========================
-   Theme Variables
+   Light academia: maroon and gold on cream, set in EB Garamond.
+   The base colors live in quartz.config.ts.
 ========================= */
 
-:root[saved-theme="light"] {
-  --light: #efeee9;
-  --dark: #1f1f1f;
-
-  --secondary: #800000;
-  --tertiary: #a64545;
+:root {
+  color-scheme: light;
+  --surface: #f2e7ce;
+  --maroon: #6b1a26;
+  --gold: #b8862b;
+  --accent: var(--secondary);
+  --myself: #80590c;
+  --loved-ones: #7a1f2b;
+  --community: #99481d;
+  --headerFont: "EB Garamond", Garamond, Georgia, serif;
+  --bodyFont: "EB Garamond", Garamond, Georgia, serif;
+  --codeFont: "EB Garamond", Garamond, Georgia, serif;
+  --step: 1.3125rem;
+  --small: 1.1875rem;
 }
 
-:root[saved-theme="dark"] {
-  --light: #141312;
-  --dark: #f2ece6;
-
-  --secondary: #a64545;
-  --tertiary: #c56a6a;
-
-  --highlight: #22201f;
+[data-pillar="Myself"] {
+  --accent: var(--myself);
+}
+[data-pillar="My-Loved-Ones"] {
+  --accent: var(--loved-ones);
+}
+[data-pillar="My-Community"] {
+  --accent: var(--community);
+}
+[data-pillar="all"] {
+  --accent: var(--dark);
 }
 
 /* =========================
-   Typography (Global)
+   Page grid
 ========================= */
 
-body {
-  font-family: "EB Garamond";
-  color: var(--dark);
-}
+.page {
+  max-width: none;
 
-/* Headings */
-h1, h2, h3, h4, h5, h6 {
-  font-family: "EB Garamond";
-  color: var(--secondary);
+  & > #quartz-body {
+    display: grid;
+    padding: 0;
+    gap: 0;
+    grid-template-rows: none;
+    grid-template-columns:
+      [full-start] minmax(1.5rem, 1fr)
+      [wide-start] 200px 40px [text-start] minmax(0, 680px) [text-end] minmax(0, 280px)
+      [wide-end] minmax(1.5rem, 1fr) [full-end];
+    grid-template-areas: none;
+
+    // Let every part of the page sit directly on the grid.
+    & .center,
+    & .page-header,
+    & .page-footer {
+      display: contents;
+    }
+
+    & .page-header > header,
+    & .page-footer > *,
+    & footer {
+      grid-column: full;
+      margin: 0;
+      display: grid;
+      grid-template-columns: subgrid;
+
+      & > * {
+        grid-column: wide;
+      }
+    }
+
+    & .page-header > header {
+      grid-row: 1;
+      border-bottom: 1px solid var(--lightgray);
+    }
+    & .page-header > .popover-hint {
+      grid-column: text-start / wide-end;
+      grid-row: 2;
+    }
+    & .center > article,
+    & .center > .popover-hint {
+      grid-column: text;
+      grid-row: 3;
+      padding-bottom: 6.5rem;
+    }
+    & .center > article.home,
+    & .center > article.garden {
+      grid-column: full;
+      display: grid;
+      grid-template-columns: subgrid;
+      padding-bottom: 0;
+    }
+    & .center > hr {
+      display: none;
+    }
+    & .page-footer > * {
+      grid-row: 4;
+    }
+    & footer {
+      grid-row: 5;
+      min-width: 0;
+      max-width: none;
+      opacity: 1;
+      border-top: 1px solid var(--lightgray);
+    }
+
+    & .sidebar.left {
+      grid-area: auto;
+      grid-column: wide-start / span 1;
+      grid-row: 3;
+      position: static;
+      height: auto;
+      padding: 0;
+    }
+    & .sidebar.left:empty,
+    & .sidebar.right {
+      display: none;
+    }
+  }
 }
 
 /* =========================
-   Quartz UI Components
+   Type
 ========================= */
 
-.sidebar,
-.page-title,
-.explorer,
-.explorer-title,
-.explorer-item,
-.explorer-item-title,
-.explorer-item-children,
-article {
-  font-family: "EB Garamond";
+h1,
+h2,
+h3 {
+  font-weight: 400;
+  text-wrap: balance;
 }
 
-/* UI elements that should NOT use serif */
-nav,
-button,
-input,
-.search-button {
-  font-family: "EB Garamond";
+a,
+a.internal {
+  font-weight: inherit;
+  line-height: inherit;
+  padding: 0;
+  border-radius: 0;
 }
 
-/* Folder / tree navigation */
-.folder-title,
-.folder-outer,
-.folder-icon + span,
-.tree-item,
-.tree-item-children {
-  font-family: "EB Garamond";
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: 4px;
 }
-
-/* =========================
-   Optional polish
-========================= */
 
 ::selection {
   background: var(--secondary);
   color: var(--light);
+}
+
+.note-title {
+  padding: 6rem 0 3.5rem;
+
+  & h1 {
+    margin: 0;
+    font-size: clamp(2.6rem, 6vw, 4rem);
+    line-height: 1.0625;
+    letter-spacing: -0.01em;
+  }
+}
+
+.pillar-label {
+  margin: 0 0 1.1rem;
+  font-size: var(--small);
+  font-style: italic;
+  line-height: 1.625rem;
+  color: var(--accent);
+
+  & a {
+    color: inherit;
+  }
+  & a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+article {
+  font-size: var(--step);
+
+  & p,
+  & li {
+    line-height: 1.5714;
+  }
+  & p {
+    margin: 0 0 1rem;
+  }
+  & li {
+    margin-bottom: 0.35rem;
+  }
+  & ul,
+  & ol {
+    padding-left: 1.4rem;
+  }
+  & li::marker {
+    color: var(--gray);
+  }
+
+  & > h1,
+  & > h2,
+  & > h3 {
+    margin: 2.75rem 0 1rem;
+    font-size: clamp(1.8rem, 4vw, 2.375rem);
+    line-height: 1.21;
+    letter-spacing: -0.005em;
+  }
+  & > :first-child {
+    margin-top: 0;
+  }
+
+  & a.internal,
+  & a.external {
+    color: var(--secondary);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.18em;
+
+    &:hover {
+      color: var(--dark);
+    }
+  }
+  & a.external .external-icon {
+    display: none;
+  }
+  & a[role="anchor"] {
+    display: none;
+  }
+
+  & .unplanted {
+    color: var(--gray);
+    text-decoration: underline dotted 1px;
+    text-underline-offset: 0.18em;
+  }
+
+  & img {
+    border-radius: 2px;
+  }
+  & p > img + em {
+    transform: none;
+    font-size: var(--small);
+    color: var(--gray);
+  }
+
+  // A note that opens with a definition leads with it.
+  & blockquote {
+    margin: 0 0 2rem;
+    padding: 0;
+    border: none;
+    font-style: italic;
+
+    & p {
+      font-size: 1.6875rem;
+      line-height: 1.407;
+      color: var(--gray);
+    }
+  }
+}
+
+/* =========================
+   Navigation and footer
+========================= */
+
+.page > #quartz-body .page-header > header,
+.page > #quartz-body footer {
+  background: var(--maroon);
+  border: none;
+  gap: 0;
+  --dark: #faf4e6;
+  --gray: #ebd9ae;
+  --secondary: #ebd9ae;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 2.25rem;
+  padding: 1.6rem 0;
+
+  & .site-title {
+    font-size: 1.6875rem;
+    font-weight: 500;
+    line-height: 2.0625rem;
+    color: var(--dark);
+  }
+  & nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 2.25rem;
+  }
+  & nav > a {
+    font-size: 1.25rem;
+    line-height: 2rem;
+    color: var(--gray);
+
+    &:hover,
+    &[aria-current] {
+      color: var(--dark);
+    }
+  }
+}
+
+.search {
+  // The panel opens over the page, so it leaves the header colors behind.
+  & > .search-container {
+    --dark: #2e1a16;
+    --gray: #665145;
+    --secondary: var(--maroon);
+  }
+
+  & > .search-button svg path,
+  & > .search-button svg circle {
+    stroke: currentColor;
+  }
+
+  flex: 0 0 auto;
+  min-width: 0;
+  max-width: none;
+
+  & > .search-button {
+    width: auto;
+    padding: 0;
+    gap: 0.4rem;
+    background: none;
+    border: none;
+    font: 400 1.25rem/2rem var(--bodyFont);
+    color: var(--gray);
+
+    &:hover {
+      color: var(--dark);
+    }
+    & p {
+      font-size: inherit;
+      line-height: inherit;
+      color: inherit;
+    }
+  }
+}
+
+.garden-footer {
+  & > p {
+    grid-column: wide-start / text-end;
+    margin: 0;
+    padding: 3rem 0 0;
+    font-size: var(--small);
+    font-style: italic;
+    color: var(--gray);
+  }
+  & > nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.25rem;
+    padding: 1rem 0 3.5rem;
+    font-size: 1.25rem;
+    line-height: 2rem;
+  }
+  & a {
+    color: var(--dark);
+  }
+  & a:hover {
+    color: var(--secondary);
+  }
+}
+
+/* =========================
+   Notes
+========================= */
+
+.about-note {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.625rem;
+
+  & dt {
+    font-size: var(--small);
+    font-style: italic;
+    color: var(--gray);
+  }
+  & dd {
+    margin: 0.25rem 0 0;
+  }
+}
+
+.growth {
+  display: inline-flex;
+
+  & svg {
+    flex: none;
+    overflow: visible;
+  }
+  align-items: center;
+  gap: 0.625rem;
+  font-size: var(--small);
+  font-style: italic;
+  line-height: 1.625rem;
+  color: var(--gray);
+
+  & path {
+    fill: none;
+    stroke: var(--gold);
+    stroke-width: 1;
+  }
+  & circle {
+    fill: var(--gold);
+  }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.note-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.875rem;
+  margin: 0;
+  padding: 1.6rem 1.75rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--lightgray);
+  border-radius: 2px;
+  transition: border-color 0.2s ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: var(--accent);
+  }
+  &[hidden] {
+    display: none;
+  }
+
+  & .pillar-label {
+    margin: 0;
+  }
+  & h3 {
+    margin: 0;
+    font-size: 1.6875rem;
+    font-weight: 500;
+    line-height: 1.22;
+  }
+  & h3 a {
+    color: var(--dark);
+    // The whole card is the link.
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+    }
+  }
+  & .excerpt {
+    margin: 0;
+    font-size: var(--small);
+    line-height: 1.75rem;
+    color: var(--gray);
+  }
+  & .growth {
+    margin-top: auto;
+  }
+}
+
+.linked-from {
+  padding: 4.5rem 0 6.5rem;
+  border-top: 1px solid var(--lightgray);
+
+  & h2 {
+    margin: 0 0 1.75rem;
+    font-size: clamp(1.8rem, 4vw, 2.375rem);
+    line-height: 1.21;
+  }
+}
+
+/* =========================
+   Home and garden
+========================= */
+
+.home,
+.garden {
+  & > * {
+    grid-column: wide;
+  }
+
+  & .hero {
+    display: block;
+    margin: 0;
+    padding: clamp(4rem, 10vw, 8.5rem) 0 clamp(3.5rem, 7vw, 6rem);
+
+    & h1 {
+      max-width: 16ch;
+      margin: 0 0 1.75rem;
+      font-size: clamp(2.8rem, 7vw, 5.25rem);
+      line-height: 1.03;
+      letter-spacing: -0.015em;
+    }
+    & blockquote,
+    & p {
+      margin: 0;
+      font-size: 1.6875rem;
+      font-style: italic;
+      line-height: 1.407;
+      color: var(--gray);
+    }
+  }
+}
+
+.home {
+  & section {
+    grid-column: full;
+    display: grid;
+    grid-template-columns: subgrid;
+    padding: 4.5rem 0 5.5rem;
+    border-top: 1px solid var(--lightgray);
+
+    & > * {
+      grid-column: wide;
+    }
+  }
+  & h2 {
+    margin: 0 0 2.25rem;
+    font-size: clamp(1.8rem, 4vw, 2.375rem);
+    line-height: 1.21;
+  }
+
+  & .enter {
+    justify-self: start;
+    margin-top: 2.25rem;
+    padding: 0.7rem 1.5rem;
+    border: 1px solid var(--secondary);
+    border-radius: 2px;
+    font-size: 1.25rem;
+    line-height: 1.6rem;
+
+    &:hover {
+      background: var(--secondary);
+      color: var(--light);
+    }
+  }
+
+  & .hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 34rem);
+    align-items: center;
+    gap: 3rem 4rem;
+  }
+
+  & .sun-path {
+    margin: 0;
+
+    & svg {
+      display: block;
+      width: 100%;
+      height: auto;
+      overflow: visible;
+    }
+    & path {
+      fill: none;
+      stroke: var(--gold);
+      stroke-width: 1.25;
+    }
+    & circle {
+      fill: var(--gold);
+    }
+    & ol {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      text-align: center;
+    }
+    & li {
+      margin: 0;
+      font-size: var(--small);
+      line-height: 1.35;
+      color: var(--gray);
+      text-wrap: balance;
+    }
+    & strong {
+      display: block;
+      margin-bottom: 0.2rem;
+      font-size: 1.35rem;
+      font-weight: 500;
+      color: var(--dark);
+    }
+  }
+
+  & .start {
+    padding-top: 0;
+    border-top: none;
+  }
+
+  & .pillars {
+    background: var(--surface);
+    border-top: none;
+
+    & > ul {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 2.5rem;
+    }
+    & ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    & > ul > li {
+      margin: 0;
+      padding-top: 1.5rem;
+      border-top: 2px solid var(--gold);
+    }
+    & .pillar-label {
+      margin-bottom: 0.4rem;
+    }
+    & h3 {
+      margin: 0 0 1rem;
+      font-size: 1.95rem;
+      line-height: 1.2;
+    }
+    & li li {
+      margin: 0 0 0.6rem;
+      font-size: 1.25rem;
+      line-height: 1.4;
+    }
+    & li li a {
+      color: var(--dark);
+    }
+    & a:hover {
+      text-decoration: underline 1px;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  & .closing p {
+    max-width: 24ch;
+    margin: 0;
+    font-size: clamp(1.8rem, 4.5vw, 2.75rem);
+    line-height: 1.25;
+    text-wrap: balance;
+  }
+}
+
+.garden {
+  & > .cards {
+    padding-bottom: 6.5rem;
+  }
+
+  & .hero {
+    padding-bottom: 3rem;
+
+    & h1 {
+      margin-bottom: 1rem;
+    }
+  }
+
+  & .filters {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--lightgray);
+  }
+  & .filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 1.5rem;
+
+    & > span {
+      flex: 0 0 5.5rem;
+      font-size: var(--small);
+      font-style: italic;
+      color: var(--gray);
+    }
+  }
+  & button {
+    min-height: 2.5rem;
+    padding: 0;
+    background: none;
+    border: none;
+    font: 400 1.25rem/1.6 var(--bodyFont);
+    color: var(--dark);
+    cursor: pointer;
+    text-decoration: underline 1px transparent;
+    text-underline-offset: 0.3em;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--secondary);
+    }
+    &[aria-pressed="true"] {
+      color: var(--secondary);
+      text-decoration-color: currentColor;
+    }
+  }
+  & .count {
+    margin: 1rem 0 0;
+    font-size: var(--small);
+    color: var(--gray);
+  }
+  & .no-match {
+    padding-bottom: 6.5rem;
+
+    & button {
+      color: var(--secondary);
+      text-decoration-color: currentColor;
+    }
+  }
+}
+
+/* =========================
+   Link previews
+========================= */
+
+.popover > .popover-inner {
+  width: 22rem;
+  max-height: 16rem;
+  padding: 1.1rem 1.25rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--lightgray);
+  border-radius: 2px;
+  box-shadow: 0 12px 32px rgb(46 28 24 / 0.2);
+  font-family: var(--bodyFont);
+  line-height: 1.5;
+
+  & .note-title {
+    padding: 0 0 0.5rem;
+  }
+  & .pillar-label {
+    display: none;
+  }
+  & h1 {
+    font-size: 1.6875rem;
+    font-weight: 500;
+    line-height: 1.22;
+  }
+  & article {
+    font-size: var(--small);
+
+    & blockquote {
+      margin-bottom: 1rem;
+      font-style: normal;
+    }
+    & blockquote p {
+      font-size: inherit;
+      line-height: 1.47;
+    }
+    & > h2,
+    & > h3 {
+      margin: 1rem 0 0.4rem;
+      font-size: 1.35rem;
+    }
+  }
+}
+
+/* =========================
+   Smaller screens
+========================= */
+
+@media (max-width: 1200px) {
+  .home .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page > #quartz-body {
+    grid-template-columns:
+      [full-start] minmax(1.5rem, 1fr)
+      [wide-start text-start] minmax(0, 720px)
+      [text-end wide-end] minmax(1.5rem, 1fr) [full-end];
+
+    & .sidebar.left {
+      grid-column: wide;
+      padding-bottom: 2.5rem;
+    }
+    // The details sit between the title and the note, so the note moves down a row.
+    & .center > article,
+    & .center > .popover-hint {
+      grid-row: 4;
+    }
+    & .page-footer > * {
+      grid-row: 5;
+    }
+    & footer {
+      grid-row: 6;
+    }
+  }
+
+  .about-note {
+    flex-flow: row wrap;
+    gap: 1rem 2.5rem;
+  }
+}
+
+@media (max-width: 800px) {
+  .note-title {
+    padding: 3.5rem 0 2rem;
+  }
+  .page > #quartz-body .center > article:not(.home, .garden) {
+    padding-bottom: 4rem;
+  }
+  .site-nav nav {
+    gap: 0.25rem 1.5rem;
+  }
+  .home .pillars > ul {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .garden .filter > span {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
 }

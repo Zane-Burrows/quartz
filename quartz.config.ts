@@ -1,5 +1,18 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import * as Component from "./quartz/components"
+
+const lightAcademia = {
+  light: "#faf4e6", // cream, page ground
+  lightgray: "#d3bf94", // rules
+  gray: "#665145", // faded ink
+  darkgray: "#2e1a16", // ink, body text
+  dark: "#2e1a16", // ink, headings
+  secondary: "#6b1a26", // maroon, links
+  tertiary: "#80590c", // gold, links on hover
+  highlight: "rgba(0, 0, 0, 0)",
+  textHighlight: "#c79a3a55",
+}
 
 /**
  * Quartz 4 Configuration
@@ -8,7 +21,7 @@ import * as Plugin from "./quartz/plugins"
  */
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Burrows Notes",
+    pageTitle: "A Framework for Time",
     pageTitleSuffix: "",
     enableSPA: true,
     enablePopovers: true,
@@ -23,33 +36,14 @@ const config: QuartzConfig = {
       fontOrigin: "googleFonts",
       cdnCaching: true,
       typography: {
-        header: "EB Garamond",
-        body: "EB Garamond",
+        header: { name: "EB Garamond", weights: [400, 500] },
+        body: { name: "EB Garamond", weights: [400, 500, 600], includeItalic: true },
         code: "EB Garamond",
       },
       colors: {
-        lightMode: {
-          light: "#efeee9",
-          lightgray: "#ddd8d2",
-          gray: "#b8b8b8",
-          darkgray: "#4e4e4e",
-          dark: "#2b2b2b",
-          secondary: "#800000",
-          tertiary: "#a64545",
-          highlight: "rgba(128, 128, 128, 0.10)",
-          textHighlight: "#80000022",
-        },
-        darkMode: {
-          light: "#161618",
-          lightgray: "#393639",
-          gray: "#646464",
-          darkgray: "#d4d4d4",
-          dark: "#ebebec",
-          secondary: "#7b97aa",
-          tertiary: "#84a59d",
-          highlight: "rgba(143, 159, 169, 0.15)",
-          textHighlight: "#b3aa0288",
-        },
+        // The garden has one look, so both modes share one palette.
+        lightMode: lightAcademia,
+        darkMode: lightAcademia,
       },
     },
   },
@@ -70,6 +64,7 @@ const config: QuartzConfig = {
       Plugin.GitHubFlavoredMarkdown(),
       Plugin.TableOfContents(),
       Plugin.CrawlLinks({ markdownLinkResolution: "shortest" }),
+      Plugin.UnplantedLinks(),
       Plugin.Description(),
       Plugin.Latex({ renderEngine: "katex" }),
     ],
@@ -77,7 +72,7 @@ const config: QuartzConfig = {
     emitters: [
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
-      Plugin.ContentPage(),
+      Plugin.ContentPage({ pageBody: Component.GardenContent() }),
       Plugin.FolderPage(),
       Plugin.TagPage(),
       Plugin.ContentIndex({

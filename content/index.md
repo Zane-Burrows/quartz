@@ -1,5 +1,9 @@
 ---
 title: A Framework for Time
+start:
+  - In Pursuit of Flow
+  - In Pursuit of Interdependence
+  - In Pursuit of Collaboration
 ---
 # A collection of notes on living intentionally
 
