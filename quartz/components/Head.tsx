@@ -1,11 +1,23 @@
+import { createHash } from "crypto"
+import { readFileSync } from "fs"
 import { i18n } from "../i18n"
-import { FullSlug, getFileExtension, joinSegments, pathToRoot } from "../util/path"
+import { FullSlug, getFileExtension, joinSegments, pathToRoot, QUARTZ } from "../util/path"
 import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/resources"
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
+
+/** Browsers hold on to icons for a long time, so an icon's address changes whenever its picture does. */
+const versioned = (icon: string) => {
+  const picture = readFileSync(joinSegments(QUARTZ, "static", icon))
+  return `static/${icon}?v=${createHash("sha256").update(picture).digest("hex").slice(0, 8)}`
+}
+
 export default (() => {
+  const icon = versioned("icon.png")
+  const touchIcon = versioned("apple-touch-icon.png")
+
   const Head: QuartzComponent = ({
     cfg,
     fileData,
@@ -25,7 +37,6 @@ export default (() => {
     const url = new URL(`https://${cfg.baseUrl ?? "example.com"}`)
     const path = url.pathname as FullSlug
     const baseDir = fileData.slug === "404" ? path : pathToRoot(fileData.slug!)
-    const iconPath = joinSegments(baseDir, "static/icon.png")
 
     // Url of current page
     const socialUrl =
@@ -82,7 +93,8 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" href={iconPath} />
+        <link rel="icon" type="image/png" sizes="512x512" href={joinSegments(baseDir, icon)} />
+        <link rel="apple-touch-icon" href={joinSegments(baseDir, touchIcon)} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
