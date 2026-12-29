@@ -11,6 +11,7 @@ stages:
     - Access points in my religious community
     - build out routine
     - chase a feeling
+    - Free to Be Ourselves
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Two Trains on Winding Paths
@@ -23,6 +24,7 @@ revisited:
   build out routine: 1
   chase a feeling: 1
   flow: 0
+  Free to Be Ourselves: 0
   Friends as Foundation: 3
   In Pursuit of Collaboration: 0
   In Pursuit of Flow: 0

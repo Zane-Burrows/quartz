@@ -14,6 +14,8 @@ When my flame is low, someone else's can keep the fire alight. When another's fl
 
 My childhood best friend and I rely on each other from separate paths, like two trains connected by nodes that flex: [[Two Trains on Winding Paths]].
 
+My sister and I are free to be ourselves around each other: [[Free to Be Ourselves]].
+
 This closeness reaches into community too, and into how I hope to live [[In Pursuit of Collaboration]].
 
 ### What I'm chasing: content and loved
