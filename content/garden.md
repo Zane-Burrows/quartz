@@ -3,7 +3,6 @@ title: The Garden
 stages:
   # Mostly bullet points
   sunrise:
-    - chase a feeling
     - flow
     - In Pursuit of Collaboration
     - Learn about another with curiosity through open-ended questions
@@ -11,6 +10,7 @@ stages:
   high noon:
     - Access points in my religious community
     - build out routine
+    - chase a feeling
     - Friends as Foundation
     - In Pursuit of Flow
     - In Pursuit of Interdependence
