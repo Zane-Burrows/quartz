@@ -36,4 +36,6 @@ These values guide our lives, and how we wish to repair the world through our ca
 
 She pushes me towards the goal of finishing my degree and starting my career. She listens with open ears to help me brainstorm ideas that I am passionate about.
 
+I support her by reminding her of the importance of taking care of herself, and of her progress in her journey.
+
 This relationship is one way I am [[In Pursuit of Interdependence]].

@@ -11,19 +11,19 @@ stages:
     - Access points in my religious community
     - build out routine
     - chase a feeling
-    - Friends as Foundation
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Two Trains on Winding Paths
   # Connections built out, and revisited at least three times
-  sunset: []
+  sunset:
+    - Friends as Foundation
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 0
   build out routine: 1
   chase a feeling: 1
   flow: 0
-  Friends as Foundation: 2
+  Friends as Foundation: 3
   In Pursuit of Collaboration: 0
   In Pursuit of Flow: 0
   In Pursuit of Interdependence: 0
