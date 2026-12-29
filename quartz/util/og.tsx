@@ -219,16 +219,7 @@ export const defaultImage: SocialImageOptions["imageStructure"] = ({
           marginBottom: "0.5rem",
         }}
       >
-        {iconBase64 && (
-          <img
-            src={iconBase64}
-            width={56}
-            height={56}
-            style={{
-              borderRadius: "50%",
-            }}
-          />
-        )}
+        {iconBase64 && <img src={iconBase64} width={56} height={56} />}
         <div
           style={{
             display: "flex",
