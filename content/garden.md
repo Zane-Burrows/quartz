@@ -11,6 +11,7 @@ stages:
     - Access points in my religious community
     - build out routine
     - chase a feeling
+    - Fearless with Words
     - Free to Be Ourselves
     - In Pursuit of Flow
     - In Pursuit of Interdependence
@@ -18,6 +19,7 @@ stages:
     - Repairing the World
     - Safe to Be Vulnerable
     - Same Values, Different Pace
+    - Trusted to Question
     - Two Trains on Winding Paths
   # Connections built out, and revisited at least three times
   sunset:
@@ -27,6 +29,7 @@ revisited:
   Access points in my religious community: 2
   build out routine: 2
   chase a feeling: 3
+  Fearless with Words: 0
   flow: 1
   Free to Be Ourselves: 1
   Friends as Foundation: 5
@@ -37,7 +40,8 @@ revisited:
   Learn about another with curiosity through open-ended questions: 2
   Repairing the World: 1
   Safe to Be Vulnerable: 1
-  Two Trains on Winding Paths: 2
+  Trusted to Question: 0
+  Two Trains on Winding Paths: 3
 ---
 
 Notes on living intentionally, still growing.
