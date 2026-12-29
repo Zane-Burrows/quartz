@@ -8,11 +8,9 @@ That tension percolates into my thoughts and my sense of what is within my contr
 
 ### How I notice
 
-I use this tool: A Journal for Your Wellbeing ([How We Feel](https://howwefeel.org/))
+I use a journal for my wellbeing, [How We Feel](https://howwefeel.org/). It works through ecological momentary assessment: at random intervals, I capture my emotions and their context in real time.
 
-- Ecological momentary assessment allows me to capture my emotions and their context in real-time at random intervals. This provides a snapshot into what activities lead to hedonic and eudaemonic happiness.
-    - Hedonic happiness - short-term enjoyment in the present moment
-    - Eudaemonic happiness - long-term meaning through sustained effort
+Together, these moments give me a snapshot of which activities lead to two kinds of happiness. **Hedonic happiness** is short-term enjoyment in the present moment. **Eudaemonic happiness** is long-term meaning through sustained effort.
 
 ### How I return to the present
 
