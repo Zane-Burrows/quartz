@@ -36,7 +36,7 @@ revisited:
   Learn about another with curiosity through open-ended questions: 0
   Repairing the World: 0
   Safe to Be Vulnerable: 0
-  Two Trains on Winding Paths: 0
+  Two Trains on Winding Paths: 1
 ---
 
 Notes on living intentionally, still growing.
