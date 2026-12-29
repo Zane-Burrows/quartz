@@ -5,18 +5,7 @@ import ContentConstructor from "../pages/Content"
 import { getDate } from "../Date"
 import { htmlToJsx } from "../../util/jsx"
 import { resolveRelative } from "../../util/path"
-import {
-  GARDEN,
-  STAGES,
-  Stage,
-  byTitle,
-  bySlug,
-  getPillars,
-  getPrompt,
-  isNote,
-  noteTitle,
-  text,
-} from "../../util/garden"
+import { GARDEN, STAGES, Stage, byTitle, bySlug, getPillars, isNote, text } from "../../util/garden"
 import { NoteCard, stageName } from "./shared"
 // @ts-ignore
 import script from "../scripts/garden.inline"
@@ -49,28 +38,6 @@ const SunPath = () => (
   </figure>
 )
 
-/** One note's journal prompt a day. The page holds them all, and the script picks by the date. */
-const DailyPrompt = ({ from, notes }: { from: File["slug"]; notes: File[] }) => {
-  const prompts = notes
-    .map((note) => ({ note, prompt: getPrompt(note) }))
-    .filter(({ prompt }) => prompt)
-    .sort((a, b) => (a.note.slug! < b.note.slug! ? -1 : 1))
-  if (prompts.length === 0) return null
-  return (
-    <section class="daily-prompt">
-      <h2>Today’s small step</h2>
-      {prompts.map(({ note, prompt }, i) => (
-        <div class="prompt" hidden={i > 0}>
-          <p>{prompt}</p>
-          <p class="source">
-            From <a href={resolveRelative(from!, note.slug!)}>{noteTitle(note)}</a>
-          </p>
-        </div>
-      ))}
-    </section>
-  )
-}
-
 const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
   const from = fileData.slug!
   const nodes = (tree as Root).children.filter((n): n is Element => n.type === "element")
@@ -100,8 +67,6 @@ const Home = ({ fileData, tree, allFiles }: QuartzComponentProps) => {
         </div>
         <SunPath />
       </header>
-
-      <DailyPrompt from={from} notes={notes} />
 
       {picks.length > 0 && (
         <section class="start">

@@ -603,36 +603,9 @@ article {
     }
   }
 
-  & .daily-prompt {
+  & .start {
     padding-top: 0;
     border-top: none;
-
-    & h2 {
-      margin-bottom: 1.5rem;
-    }
-    & .prompt {
-      padding: 2rem 2.25rem;
-      background: var(--surface);
-      border: 1px solid var(--lightgray);
-      border-left: 3px solid var(--gold);
-      border-radius: 2px;
-
-      &[hidden] {
-        display: none;
-      }
-      & p {
-        max-width: 48ch;
-        margin: 0;
-        font-size: 1.6875rem;
-        line-height: 1.407;
-      }
-      & .source {
-        margin-top: 1rem;
-        font-size: var(--small);
-        font-style: italic;
-        color: var(--gray);
-      }
-    }
   }
 
   & .closing p {

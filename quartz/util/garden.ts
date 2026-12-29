@@ -155,11 +155,3 @@ export function getExcerpt(f: File): string {
   line = capitalize(line)
   return /[.!?…]$/.test(line) ? line : line + "."
 }
-
-/** The journal prompt that closes a note: the text of its "[!journal]" callout. */
-export function getPrompt(f: File): string {
-  const callout = findAll(f.htmlAst ?? { type: "root", children: [] }, "blockquote").find(
-    (n) => (n.properties["data-callout"] ?? n.properties.dataCallout) === "journal",
-  )
-  return callout ? findAll(callout, "p").slice(1).map(text).join(" ").trim() : ""
-}
