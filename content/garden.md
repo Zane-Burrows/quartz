@@ -7,7 +7,6 @@ stages:
     - flow
     - In Pursuit of Collaboration
     - Learn about another with curiosity through open-ended questions
-    - Social Support Interaction Coding System
   # Converted to prose
   high noon:
     - Access points in my religious community
@@ -29,7 +28,6 @@ revisited:
   In Pursuit of Flow: 0
   In Pursuit of Interdependence: 0
   Learn about another with curiosity through open-ended questions: 0
-  Social Support Interaction Coding System: 0
   Two Trains on Winding Paths: 0
 ---
 
