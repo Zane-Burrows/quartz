@@ -1,3 +1,12 @@
+// The home page shows one prompt a day, changing at the reader's own midnight.
+document.addEventListener("nav", () => {
+  const prompts = [...document.querySelectorAll<HTMLElement>(".daily-prompt .prompt")]
+  if (prompts.length === 0) return
+  const now = new Date()
+  const day = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86_400_000
+  prompts.forEach((prompt, i) => (prompt.hidden = i !== day % prompts.length))
+})
+
 document.addEventListener("nav", () => {
   const garden = document.querySelector<HTMLElement>("article.garden")
   if (!garden) return
