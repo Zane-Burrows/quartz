@@ -2,7 +2,7 @@
 tags:
   - live-for-my-loved-ones
 ---
-My sibling and I are quite different, and that is where we learn best. Our values are similar, yet our methods of living them are so different. That is what I love.
+My chosen sibling and I are family by choice. We are quite different, and that is where we learn best. Our values are similar, yet our methods of living them are so different. That is what I love.
 
 ### Two ways to be outdoors
 
