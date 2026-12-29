@@ -29,6 +29,14 @@ Aron's 36 Questions builds the map quickly. Love maps keep it current.
 - Content reflection - restate what they said in your own words, then let them correct you. 
 - Summarizing - pulls together multiple themes and key points across the conversation
 
+### My favorite question
+
+"What would your ideal Tuesday look like?"
+
+It is my favorite question to ask, and it opens my eyes to someone's values. I love the way people's eyes light up as they talk about their passions, what excites them and what they find joy in.
+
+I remember sitting at brunch with [[Friends as Foundation|my partner]] when I asked this question. It helped me learn just how important her friends are to her.
+
 ### What I learned
 
 People change, so what I know about them needs updating. A specific question invites a story.

@@ -33,6 +33,8 @@ On the trip, we spoke with a member of a service leading team who had just led o
 
 His team lowered the barrier in small ways. One member hummed a drone, another drummed a simple beat, and he led the melody. People only had to hum one note or clap to a simple beat to feel a part of the service.
 
+That trip was transformative in my desire to bring my musical skills to help the community. I listened for years before I took a lead, which is part of being [[In Pursuit of Collaboration]].
+
 ### What I learned
 
 My first time was terrifying. I sat in the back and followed everyone else's steps. Later I learned that a person can hum one note and feel a part of the service. The way in can be that small.

@@ -27,6 +27,16 @@ Explore the needs of the people
 3. Gather - Build a knowledge base of what people actually need
 4. Focus - Determine three pain points
 
+### When I listened first
+
+I listened before building when I entered my new religious community. I aimed to be respectful of its culture before officially joining myself. I wanted to take on the responsibility with full understanding.
+
+I aim to be a leader, to make decisions. However, I spent years in text study and learning melodies before feeling confident to take a lead. My childhood best friend encouraged me to take up cautious space with my opinions.
+
+I felt welcomed, but [[Access points in my religious community|one trip]] was transformative in my desire to bring my musical skills to help the community.
+
+Now that I am officially in the community, I feel free to take up space. I have spent more than half a decade learning and absorbing.
+
 ### Collaboration changes with community
 
 - Therapist - Working in depth with a few people

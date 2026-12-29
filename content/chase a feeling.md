@@ -6,6 +6,14 @@ When I am lost, I can trace it to sensations in my body. It is like I am holding
 
 That tension percolates into my thoughts and my sense of what is within my control. I try to plan to control the future, when in reality the planning comes from a sense of lack of control in the present.
 
+### One morning
+
+Sometimes I wake up and realize I'm holding my breath. It's a whole body feeling, and I feel tense in my chest.
+
+I remember waking up a few years ago and realizing something was wrong. I needed to fix it. The people I was close to were about to leave, and I needed to work on myself, so I could survive the transition.
+
+That started my journaling habit. I journaled on and off, but journaling brought me a sense of calm to release my automatic negative thoughts. Now it is part of [[build out routine|my morning routine]].
+
 ### How I notice
 
 I use a journal for my wellbeing, [How We Feel](https://howwefeel.org/). It works through ecological momentary assessment: at random intervals, I capture my emotions and their context in real time.
