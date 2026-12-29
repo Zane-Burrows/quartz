@@ -28,3 +28,11 @@ Aron's 36 Questions builds the map quickly. Love maps keep it current.
 - Encourager - a short prompt that demonstrates you are listening. "mhms" or head nods
 - Content reflection - restate what they said in your own words, then let them correct you. 
 - Summarizing - pulls together multiple themes and key points across the conversation
+
+### What I learned
+
+People change, so what I know about them needs updating. A specific question invites a story.
+
+> [!journal] A small step
+>
+> Ask someone, "What was the best part of your day?" Then say what you heard in your own words, and let them correct you.

@@ -48,7 +48,7 @@
     grid-template-rows: none;
     grid-template-columns:
       [full-start] minmax(1.5rem, 1fr)
-      [wide-start] 200px 40px [text-start] minmax(0, 680px) [text-end] minmax(0, 280px)
+      [wide-start] 200px 40px [text-start] minmax(0, 640px) [text-end] minmax(0, 320px)
       [wide-end] minmax(1.5rem, 1fr) [full-end];
     grid-template-areas: none;
 
@@ -85,6 +85,11 @@
       grid-column: text;
       grid-row: 3;
       padding-bottom: 6.5rem;
+    }
+    & .center > .lesson {
+      grid-column: text-end / wide-end;
+      grid-row: 3;
+      padding: 0 0 6.5rem 2.5rem;
     }
     & .center > article.home,
     & .center > article.garden {
@@ -727,6 +732,74 @@ article {
 }
 
 /* =========================
+   What I learned: the lesson beside each note, with its journal prompt
+========================= */
+
+.to-lesson {
+  display: none;
+  font-size: 1.25rem;
+  color: var(--secondary);
+  text-decoration: underline 1px;
+  text-underline-offset: 0.18em;
+}
+
+.lesson {
+  font-size: 1.25rem;
+
+  // The panel stays in view while the note scrolls.
+  & > div {
+    position: sticky;
+    top: 2rem;
+    max-height: calc(100vh - 4rem);
+    overflow-y: auto;
+  }
+
+  & h2,
+  & h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.6875rem;
+    line-height: 1.22;
+  }
+  & a[role="anchor"] {
+    display: none;
+  }
+  & p {
+    margin: 0 0 1rem;
+    line-height: 1.5;
+  }
+
+  & .callout[data-callout="journal"] {
+    margin: 1.5rem 0 0;
+    padding: 1.25rem 1.4rem 1.4rem;
+    background: var(--surface);
+    border: 1px solid var(--lightgray);
+    border-left: 3px solid var(--gold);
+    border-radius: 2px;
+
+    & > .callout-title {
+      padding: 0;
+
+      & > .callout-icon {
+        display: none;
+      }
+      & p {
+        margin: 0 0 0.4rem;
+        font-size: var(--small);
+        font-style: italic;
+        font-weight: 400;
+        color: var(--gray);
+      }
+    }
+    & > .callout-content p {
+      margin: 0;
+      font-size: 1.3125rem;
+      line-height: 1.45;
+      color: var(--dark);
+    }
+  }
+}
+
+/* =========================
    Smaller screens
 ========================= */
 
@@ -750,11 +823,34 @@ article {
     & .center > .popover-hint {
       grid-row: 4;
     }
-    & .page-footer > * {
+    & .center > .to-lesson {
+      display: block;
+      grid-column: wide;
+      grid-row: 4;
+      justify-self: start;
+      margin-bottom: 2rem;
+    }
+    & .center > article:not(.home, .garden) {
       grid-row: 5;
     }
-    & footer {
+    & .center > article:has(+ .lesson) {
+      padding-bottom: 2.75rem;
+    }
+    & .center > .lesson {
+      grid-column: wide;
       grid-row: 6;
+      padding: 0 0 6.5rem;
+
+      & > div {
+        position: static;
+        max-height: none;
+      }
+    }
+    & .page-footer > * {
+      grid-row: 7;
+    }
+    & footer {
+      grid-row: 8;
     }
   }
 
@@ -768,7 +864,8 @@ article {
   .note-title {
     padding: 3.5rem 0 2rem;
   }
-  .page > #quartz-body .center > article:not(.home, .garden) {
+  .page > #quartz-body .center > article:not(.home, .garden, :has(+ .lesson)),
+  .page > #quartz-body .center > .lesson {
     padding-bottom: 4rem;
   }
   .site-nav nav {

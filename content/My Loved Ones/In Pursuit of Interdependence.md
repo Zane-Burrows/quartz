@@ -41,4 +41,12 @@ Sometimes showing up is simply being there, quietly. Sometimes it is reassurance
 ### What I've been reading
 
 - [Aron et al., The Experimental Generation of Interpersonal Closeness](https://journals.sagepub.com/doi/epdf/10.1177/0146167297234003)
-- [Aron et al., Couples' shared participation in novel and arousing activities](https://pubmed.ncbi.nlm.nih.gov/10707334/) 
+- [Aron et al., Couples' shared participation in novel and arousing activities](https://pubmed.ncbi.nlm.nih.gov/10707334/)
+
+### What I learned
+
+Sometimes my flame is low. Someone else's can keep the fire alight, and on another day I can do the same for them.
+
+> [!journal] A small step
+>
+> How is your flame today? If it is low, spend a few minutes near someone you trust. If it is steady, offer someone your quiet presence.

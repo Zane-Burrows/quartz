@@ -31,3 +31,11 @@ Explore the needs of the people
 
 - Therapist - Working in depth with a few people
 - Religious community - Working in breadth, creating meaning for several people
+
+### What I learned
+
+I listen before I build. When I observe first, I can learn what people actually need.
+
+> [!journal] A small step
+>
+> The next time you are in a group, watch before you offer anything. What do people seem to need?

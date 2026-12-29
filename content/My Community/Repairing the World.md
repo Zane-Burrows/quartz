@@ -19,3 +19,11 @@ Justice can be performed through acts of service or gifts. By contributing anony
 This is how I learn, through conversation. The conversation drives natural curiosity and gives real-time feedback on confusing topics.
 
 We share these values as partners, with [[Friends as Foundation|friendship as our foundation]].
+
+### What I learned
+
+Repair starts with one person. I don't have to reach everyone, because one person affects a few, and those few affect the next.
+
+> [!journal] A small step
+>
+> Choose one person or cause you care about. What could you give this week without anyone knowing it was you?

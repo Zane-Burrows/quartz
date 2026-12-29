@@ -31,3 +31,11 @@ Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Mus
 ### Where this comes from
 
 - [[flow]]: Mihaly Csikszentmihalyi's conditions of clear goals, immediate feedback and a balance of challenge and skill, with an illustration by Austin Kleon
+
+### What I learned
+
+I still get pulled out of flow. When it happens, I take a break, let music cue the start, and return.
+
+> [!journal] A small step
+>
+> What already holds all of your attention? Choose one song to mark the start, and give it ten minutes today.

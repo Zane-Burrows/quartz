@@ -29,3 +29,11 @@ My partner and I check in daily. She asks, "What was your favorite part of today
 Exercise helps me shift during the day. Coming home to my partner after a long day signals that the day's work is over, and my evening for loved ones begins.
 
 I tried working at certain hours, but it didn't hold without accountability points. An accountability point can be hours logged for each project, or body doubling, working alongside someone else.
+
+### What I learned
+
+Instead of pushing further, I go with the river and lean on a strength I already have. I am a morning person, so my morning is sacred. I journal to regulate my nervous system before the day begins.
+
+> [!journal] A small step
+>
+> What time of day comes naturally to you? Tomorrow, keep ten minutes of it for something that steadies you.

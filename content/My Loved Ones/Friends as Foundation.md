@@ -27,3 +27,11 @@ I support her by reminding her of the importance of taking care of herself, and 
 What brings us together is our shared values, and how we wish to [[Repairing the World|repair the world]].
 
 This relationship is one way I am [[In Pursuit of Interdependence]].
+
+### What I learned
+
+We build interdependence through small actions. A reassuring smile can be a whole check-in.
+
+> [!journal] A small step
+>
+> What small thing do you already do that shows someone you care? Do it once today, with awareness.

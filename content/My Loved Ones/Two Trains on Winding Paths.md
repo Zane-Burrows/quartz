@@ -39,3 +39,11 @@ We love to walk and chat. It keeps both our minds and bodies engaged, like the a
 We are great intellectual partners, like Hillel the Elder and Shammai, since we trust that we can question each other's beliefs on the world.
 
 This is one way I live [[In Pursuit of Interdependence]].
+
+### What I learned
+
+Two paths can curve away from each other and stay connected. My friend is fearless about putting into words what our friendship means, and I aspire to do the same.
+
+> [!journal] A small step
+>
+> Whose path has curved away from yours? Send them one sentence about what they mean to you.

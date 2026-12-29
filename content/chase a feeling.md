@@ -32,3 +32,11 @@ Being lost asks me to relearn how to be in the present. My partner pushes me tow
 
 - Inspired - Affected powerfully by something in a way that motivates you to do something
 - Awe - Feeling like you are in the presence of something vast
+
+### What I learned
+
+When I try to plan my way to control over the future, I am usually feeling a lack of control in the present. My body holds that tension, like a breath I don't realize I am holding. I can notice it before I try to fix it, then ask which feeling I am missing.
+
+> [!journal] A small step
+>
+> Are you holding your breath right now? Let it go, then name one feeling you would like more of today.

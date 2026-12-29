@@ -15,3 +15,11 @@ She is caring and generous. She has helped me through several life transitions b
 She doesn't pretend to understand another person's point of view. She learns about it first. This is one way to [[Learn about another with curiosity through open-ended questions|learn about another with curiosity]].
 
 This relationship is one way I am [[In Pursuit of Interdependence]].
+
+### What I learned
+
+I am free to be myself around someone who meets me without judgment. Through several life transitions, my sister didn't ask any questions. She showed up.
+
+> [!journal] A small step
+>
+> When do you feel free to be yourself, even if it is only when you are alone? Give yourself five minutes of that today.

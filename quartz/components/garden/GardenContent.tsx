@@ -131,13 +131,42 @@ const Garden = ({ fileData, tree, allFiles, cfg }: QuartzComponentProps) => {
   )
 }
 
+const LESSON = "what i learned"
+
+// A note's closing lesson leaves the article for the side panel. On narrow screens it follows the note.
+const Note = (props: QuartzComponentProps & { Content: QuartzComponent }) => {
+  const { Content, ...rest } = props
+  const { children } = props.tree as Root
+  const start = children.findIndex(
+    (n) =>
+      n.type === "element" && /^h[2-6]$/.test(n.tagName) && text(n).trim().toLowerCase() === LESSON,
+  )
+  if (start < 0) return <Content {...rest} />
+
+  const heading = children[start] as Element
+  const part = (nodes: Root["children"]) => ({ type: "root", children: nodes }) as Root
+  return (
+    <>
+      <a class="to-lesson" href={`#${heading.properties.id}`}>
+        Skip to what I learned
+      </a>
+      <Content {...rest} tree={part(children.slice(0, start))} />
+      <aside class="lesson popover-hint" aria-labelledby={String(heading.properties.id)}>
+        <div>
+          {htmlToJsx(props.fileData.filePath!, part(children.slice(start))) as ComponentChildren}
+        </div>
+      </aside>
+    </>
+  )
+}
+
 export default (() => {
   const Content = ContentConstructor()
   const GardenContent: QuartzComponent = (props: QuartzComponentProps) => {
     if (props.fileData.slug === "index") return <Home {...props} />
     if (props.fileData.slug === GARDEN && bySlug(props.allFiles, GARDEN))
       return <Garden {...props} />
-    return <Content {...props} />
+    return <Note {...props} Content={Content} />
   }
   GardenContent.afterDOMLoaded = script
   return GardenContent
