@@ -1,0 +1,25 @@
+---
+tags:
+  - live-for-my-loved-ones
+---
+My partner and I are friends first. We were friends for two years before we became partners, and that friendship is our foundation.
+
+We support each other, we enjoy each other's company, and we push each other towards our goals.
+
+### How we enjoy each other's company
+
+Coming home to my partner after a long day signals that the day's work is over. Some evenings are parallel play, enjoying each other's company while doing separate activities.
+
+### How we support each other
+
+We support each other through nature walks, journaling, and [[Learn about another with curiosity through open-ended questions|listening]] to each other's passions.
+
+She lights up about making music and intuitive eating. I light up about mental health and its intersection with technology.
+
+When she talks about music, I am inspired by her passion. She reminds me of the beauty of creation and the importance of [[In Pursuit of Flow|flow state]].
+
+### How we push each other
+
+She pushes me towards the goal of finishing my degree and starting my career. She listens with open ears to help me brainstorm ideas that I am passionate about.
+
+This relationship is one way I am [[In Pursuit of Interdependence]].

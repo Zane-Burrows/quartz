@@ -22,7 +22,7 @@ My counseling classes are at fixed times, so this part of the day is already dec
 
 **Evening: #live-for-my-loved-ones**
 
-My partner and I check in daily. She asks, "What was your favorite part of today?" and we become [[Two Souls Meeting in the Present]]. Other evenings are parallel play, enjoying each other's company while doing separate activities.
+My partner and I check in daily. She asks, "What was your favorite part of today?" Other evenings are parallel play, enjoying each other's company while doing separate activities.
 
 ### Moving from one part to the next
 

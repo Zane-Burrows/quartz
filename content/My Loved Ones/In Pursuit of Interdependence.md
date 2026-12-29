@@ -20,7 +20,7 @@ This closeness reaches into community too, and into how I hope to live [[In Purs
 
 When I [[chase a feeling]] with the people I love, I am looking for two: content and loved.
 
-I feel content when I am sitting on the couch with my partner, drinking our morning coffees, and I feel grateful for this moment in time. The two are a cycle: when I am content, I am grateful for my loved ones, and that gratitude feeds back into feeling content. My partner and I help each other stay present: [[Two Souls Meeting in the Present]].
+I feel content when I am sitting on the couch with my partner, drinking our morning coffees, and I feel grateful for this moment in time. The two are a cycle: when I am content, I am grateful for my loved ones, and that gratitude feeds back into feeling content. My partner and I were friends before we were partners: [[Friends First]].
 
 I feel supported, and so loved, when I am going through a major milestone and the people around me are there by my side.
 
