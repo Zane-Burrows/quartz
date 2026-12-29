@@ -16,8 +16,6 @@ Together, these moments give me a snapshot of which activities lead to two kinds
 
 Being lost asks me to relearn how to be in the present. My partner pushes me towards this: [[Friends as Foundation]].
 
-I begin with feelings that keep me in the present, particularly rest through [[In Pursuit of Flow|flow]] activities.
-
 ### When something is off, I realign
 
 **#live-for-myself** → [[In Pursuit of Flow]]
