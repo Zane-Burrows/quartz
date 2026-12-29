@@ -18,6 +18,10 @@ She lights up about making music and intuitive eating. I light up about mental h
 
 When she talks about music, I am inspired by her passion. She reminds me of the beauty of creation and the importance of [[In Pursuit of Flow|flow state]].
 
+### What brings us together
+
+We share similar values in our community, and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
+
 ### How we push each other
 
 She pushes me towards the goal of finishing my degree and starting my career. She listens with open ears to help me brainstorm ideas that I am passionate about.

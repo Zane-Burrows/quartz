@@ -24,7 +24,7 @@ revisited:
   build out routine: 1
   chase a feeling: 0
   flow: 0
-  Friends First: 0
+  Friends First: 1
   In Pursuit of Collaboration: 0
   In Pursuit of Flow: 0
   In Pursuit of Interdependence: 0
