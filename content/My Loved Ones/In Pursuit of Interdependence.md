@@ -34,7 +34,7 @@ There are two types of time: active and passive.
 
 ### How I show up
 
-Sometimes showing up is simply being there, quietly. Sometimes it is reassurance through words of affirmation, and sometimes it is offering resources or acts of service. In the language of the [Social Support Interaction Coding System](https://pubmed.ncbi.nlm.nih.gov/9583325/), words of affirmation are Positive Emotional support, and acts of service are Positive Instrumental support.
+Sometimes showing up is simply being there, quietly. Sometimes it is reassurance through words of affirmation, and sometimes it is offering resources or acts of service. In the language of the [Social Support Interaction Coding System](https://www.researchgate.net/publication/279623884_The_social_support_interaction_coding_system_SSICS), words of affirmation are Positive Emotional support, and acts of service are Positive Instrumental support.
 
 ### What I've been reading
 
