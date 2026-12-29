@@ -17,6 +17,7 @@ stages:
     - Inspired by Her
     - Repairing the World
     - Safe to Be Vulnerable
+    - Same Values, Different Pace
     - Two Trains on Winding Paths
   # Connections built out, and revisited at least three times
   sunset:
