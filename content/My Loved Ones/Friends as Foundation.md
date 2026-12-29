@@ -22,7 +22,7 @@ When she talks about music, I am inspired by her passion. She reminds me of the 
 
 ### What brings us together
 
-We share similar values in our [[In Pursuit of Collaboration|community]], and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
+We share similar values in our [[Access points in my religious community|community]], and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
 
 ### How we push each other
 
