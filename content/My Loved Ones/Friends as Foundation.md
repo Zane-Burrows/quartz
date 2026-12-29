@@ -1,6 +1,8 @@
 ---
 tags:
   - live-for-my-loved-ones
+aliases:
+  - My Loved Ones/Friends First
 ---
 My partner and I are friends first. We were friends for two years before we became partners, and that friendship is our foundation.
 
@@ -20,7 +22,7 @@ When she talks about music, I am inspired by her passion. She reminds me of the 
 
 ### What brings us together
 
-We share similar values in our community, and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
+We share similar values in our [[In Pursuit of Collaboration|community]], and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
 
 ### How we push each other
 

@@ -12,7 +12,7 @@ stages:
   high noon:
     - Access points in my religious community
     - build out routine
-    - Friends First
+    - Friends as Foundation
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Two Trains on Winding Paths
@@ -24,7 +24,7 @@ revisited:
   build out routine: 1
   chase a feeling: 0
   flow: 0
-  Friends First: 1
+  Friends as Foundation: 1
   In Pursuit of Collaboration: 0
   In Pursuit of Flow: 0
   In Pursuit of Interdependence: 0
