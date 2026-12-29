@@ -22,7 +22,7 @@ stages:
 revisited:
   Access points in my religious community: 0
   build out routine: 1
-  chase a feeling: 0
+  chase a feeling: 1
   flow: 0
   Friends as Foundation: 2
   In Pursuit of Collaboration: 0
