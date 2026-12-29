@@ -23,6 +23,11 @@ interface RenderComponents {
 }
 
 const headerRegex = new RegExp(/h[1-6]/)
+
+// Marks the stylesheet and scripts of each build, so that browsers never pair a new page with old
+// saved copies of them. The router reloads the page when the mark changes (see spa.inline.ts).
+const buildVersion = `?v=${Date.now().toString(36)}`
+
 export function pageResources(
   baseDir: FullSlug | RelativeURL,
   staticResources: StaticResources,
@@ -33,13 +38,13 @@ export function pageResources(
   const resources: StaticResources = {
     css: [
       {
-        content: joinSegments(baseDir, "index.css"),
+        content: joinSegments(baseDir, "index.css") + buildVersion,
       },
       ...staticResources.css,
     ],
     js: [
       {
-        src: joinSegments(baseDir, "prescript.js"),
+        src: joinSegments(baseDir, "prescript.js") + buildVersion,
         loadTime: "beforeDOMReady",
         contentType: "external",
       },
@@ -55,7 +60,7 @@ export function pageResources(
   }
 
   resources.js.push({
-    src: joinSegments(baseDir, "postscript.js"),
+    src: joinSegments(baseDir, "postscript.js") + buildVersion,
     loadTime: "afterDOMReady",
     moduleType: "module",
     contentType: "external",

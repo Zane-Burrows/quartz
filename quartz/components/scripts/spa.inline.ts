@@ -57,6 +57,13 @@ function startLoading() {
 }
 
 let isNavigating = false
+// Which build a page's stylesheet belongs to
+const buildOf = (doc: Document) =>
+  doc
+    .querySelector('link[rel="stylesheet"][href*="index.css"]')
+    ?.getAttribute("href")
+    ?.split("?")[1]
+
 let p: DOMParser
 async function _navigate(url: URL, isBack: boolean = false) {
   isNavigating = true
@@ -77,6 +84,13 @@ async function _navigate(url: URL, isBack: boolean = false) {
 
   if (!contents) return
 
+  // the site was updated since this tab opened: load the page in full to get the new styles
+  const html = p.parseFromString(contents, "text/html")
+  if (buildOf(html) !== buildOf(document)) {
+    window.location.assign(url)
+    return
+  }
+
   // notify about to nav
   const event: CustomEventMap["prenav"] = new CustomEvent("prenav", { detail: {} })
   document.dispatchEvent(event)
@@ -85,7 +99,6 @@ async function _navigate(url: URL, isBack: boolean = false) {
   cleanupFns.forEach((fn) => fn())
   cleanupFns.clear()
 
-  const html = p.parseFromString(contents, "text/html")
   normalizeRelativeURLs(html, url)
 
   let title = html.querySelector("title")?.textContent
