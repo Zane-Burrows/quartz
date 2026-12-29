@@ -24,6 +24,14 @@ When she talks about music, I am inspired by her passion. She reminds me of the 
 
 We share similar values in our [[Access points in my religious community|community]], and that is what brings us together in our shared passions: repairing the world, justice, and learning through questioning.
 
+These values guide our lives, and how we wish to repair the world through our careers.
+
+**Repairing the world** starts with one person. One person affects a few, those few affect the next, and it compounds, similar to [Steal Like an Artist](https://austinkleon.com/steal/).
+
+**Justice** can be performed through acts of service or gifts. By contributing anonymously to causes, one repairs the world.
+
+**Learning through questioning** is how I learn, through conversation. The conversation drives natural curiosity and gives real-time feedback on confusing topics.
+
 ### How we push each other
 
 She pushes me towards the goal of finishing my degree and starting my career. She listens with open ears to help me brainstorm ideas that I am passionate about.
