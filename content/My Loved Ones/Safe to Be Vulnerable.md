@@ -12,4 +12,4 @@ We were friends then, and this is part of how we have [[Friends as Foundation|fr
 
 ### Dancing and singing together
 
-We are able to dance and sing together freely. This is an act of vulnerability, because neither of us is one to do it in the company of strangers. I love that we do this together, and that we are [[Free to Be Ourselves|free to be ourselves]].
+We are able to dance and sing together freely. This is an act of vulnerability, because neither of us is one to do it in the company of strangers. I love that we do this together, and that we are [[Free to Be Ourselves|free to be ourselves]], like with my sister.
