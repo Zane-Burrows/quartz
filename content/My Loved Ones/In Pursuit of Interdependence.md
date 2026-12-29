@@ -16,6 +16,8 @@ My childhood best friend and I rely on each other from separate paths, like two 
 
 My sister and I are free to be ourselves around each other: [[Free to Be Ourselves]].
 
+My sibling and I share similar values and live them at our own pace: [[Same Values, Different Pace]].
+
 This closeness reaches into community too, and into how I hope to live [[In Pursuit of Collaboration]].
 
 ### What I'm chasing: content and loved
