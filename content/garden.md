@@ -29,7 +29,7 @@ stages:
 revisited:
   Access points in my religious community: 2
   Around the Dinner Table: 0
-  build out routine: 2
+  build out routine: 3
   chase a feeling: 3
   Dancing and Singing Together: 2
   Fearless with Words: 0
