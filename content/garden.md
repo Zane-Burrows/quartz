@@ -31,7 +31,7 @@ revisited:
   chase a feeling: 3
   Fearless with Words: 0
   flow: 1
-  Free to Be Ourselves: 1
+  Free to Be Ourselves: 2
   Friends as Foundation: 5
   In Pursuit of Collaboration: 2
   In Pursuit of Flow: 1
