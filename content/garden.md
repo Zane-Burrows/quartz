@@ -17,6 +17,7 @@ stages:
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Inspired by Her
+    - Lowering the Barrier
     - Repairing the World
     - Safe to Be Vulnerable
     - Same Values, Different Pace
@@ -40,6 +41,7 @@ revisited:
   In Pursuit of Interdependence: 2
   Inspired by Her: 1
   Learn about another with curiosity through open-ended questions: 2
+  Lowering the Barrier: 0
   Repairing the World: 1
   Safe to Be Vulnerable: 1
   Trusted to Question: 0

@@ -12,7 +12,7 @@ It starts with one person. One person affects a few, those few affect the next, 
 
 ### Justice
 
-Justice can be performed through acts of service or gifts. By contributing anonymously to causes, one repairs the world.
+Justice can be performed through [[Lowering the Barrier|acts of service or gifts]]. By contributing anonymously to causes, one repairs the world.
 
 ### Learning through questioning
 
