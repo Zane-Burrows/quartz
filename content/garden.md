@@ -9,6 +9,7 @@ stages:
   # Converted to prose
   high noon:
     - Access points in my religious community
+    - Around the Dinner Table
     - build out routine
     - chase a feeling
     - Dancing and Singing Together
@@ -27,6 +28,7 @@ stages:
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 2
+  Around the Dinner Table: 0
   build out routine: 2
   chase a feeling: 3
   Dancing and Singing Together: 2
