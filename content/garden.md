@@ -37,7 +37,7 @@ revisited:
   Friends as Foundation: 5
   In Pursuit of Collaboration: 2
   In Pursuit of Flow: 1
-  In Pursuit of Interdependence: 1
+  In Pursuit of Interdependence: 2
   Inspired by Her: 1
   Learn about another with curiosity through open-ended questions: 2
   Repairing the World: 1

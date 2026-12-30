@@ -18,6 +18,8 @@ My sister and I are free to be ourselves around each other: [[Dancing and Singin
 
 My chosen sibling and I share similar values and live them at our own pace: [[Same Values, Different Pace]].
 
+My parents are my safe base, giving me the freedom to explore and return: [[Around the Dinner Table]].
+
 This closeness reaches into community too, and into how I hope to live [[In Pursuit of Collaboration]].
 
 ### What I'm chasing: content and loved
