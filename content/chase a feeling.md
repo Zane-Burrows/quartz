@@ -1,12 +1,12 @@
 >Chase a Feeling - pursuing a specific emotional state, rush, or sense of fulfillment
 
-### What does being lost feel like in your body?
+### Being lost feels like holding my breath
 
 When I am lost, I can trace it to sensations in my body. It is like I am holding my breath without realizing.
 
 That tension percolates into my thoughts and my sense of what is within my control. I try to plan to control the future, when in reality the planning comes from a sense of lack of control in the present.
 
-### What brings you a sense of calm?
+### Journaling brought me a sense of calm
 
 Sometimes I wake up and realize I'm holding my breath. It's a whole body feeling, and I feel tense in my chest.
 
@@ -14,17 +14,17 @@ I remember waking up a few years ago and realizing something was wrong. I needed
 
 That started my journaling habit. I journaled on and off, but journaling brought me a sense of calm to release my automatic negative thoughts. Now it is part of [[build out routine|my morning routine]].
 
-### How do you notice what you are feeling?
+### I notice by capturing my emotions in real time
 
 I use a journal for my wellbeing, [How We Feel](https://howwefeel.org/). It works through ecological momentary assessment: at random intervals, I capture my emotions and their context in real time.
 
 Together, these moments give me a snapshot of which activities lead to two kinds of happiness. **Hedonic happiness** is short-term enjoyment in the present moment. **Eudaemonic happiness** is long-term meaning through sustained effort.
 
-### Who brings you back to the present?
+### My partner pushes me towards the present
 
 Being lost asks me to relearn how to be in the present. My partner pushes me towards this: [[Friends as Foundation]].
 
-### Which feeling are you missing?
+### When something is off, I ask which feeling is missing
 
 **#live-for-myself** → [[In Pursuit of Flow]]
 

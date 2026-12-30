@@ -6,7 +6,7 @@ My childhood best friend and I are two trains, each on our own path. The paths c
 
 We enjoy each other's company, we support each other, and we push each other to question what we believe.
 
-### What shared history keeps you connected?
+### Our shared history keeps us connected
 
 The nodes are our shared history.
 
@@ -17,13 +17,13 @@ That day, we went on a hike with another good friend, and it dawned on me that t
 
 Now we are long distance, across the country from each other, and the nodes flex to reach that far.
 
-### With whom does it feel as if nothing has changed?
+### Each time we meet, it feels as if nothing has changed
 
 We love to walk and chat. It keeps both our minds and bodies engaged, like the activities that bring me into [[In Pursuit of Flow|flow]].
 
 Almost immediately after seeing each other, it feels as if nothing has changed.
 
-### How do you stay close from far away?
+### Regular phone calls keep the nodes from breaking
 
 Regular phone calls keep the nodes from breaking.
 
@@ -34,7 +34,7 @@ They always remind me of the importance of our friendship. They are [[Fearless w
 
 I support them by listening with curiosity and asking [[Learn about another with curiosity through open-ended questions|open-ended questions]].
 
-### Who do you trust to question your beliefs?
+### We trust each other to question our beliefs
 
 We are great intellectual partners, because we [[Trusted to Question|trust each other to question]] our beliefs on the world.
 

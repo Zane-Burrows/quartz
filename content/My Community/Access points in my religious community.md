@@ -6,11 +6,11 @@ tags:
 
 > barrier to entry - what makes it hard for a newcomer to join in
 
-### Where do you find meaning in a community?
+### People find meaning through different access points
 
 As a university student leader in my religious organization, I learned that people find meaning through different access points.
 
-### What was your way in?
+### Music and questions were my way in
 
 I did not grow up in this religion, so I entered the community cautiously and wanted to be respectful of its culture.
 
@@ -19,13 +19,13 @@ I did not grow up in this religion, so I entered the community cautiously and wa
 
 I moved into leadership through music, playing drums and guitar
 
-### October 2021 - When were you last new somewhere?
+### October 2021 - I was terrified, and I knew I was coming back
 
 Coming to religious community for the first time was terrifying. I did not know any of the customs. I sat in the back and did my best to follow everyone else's steps. I wondered if I would ever return, or if this was a great one-off learning experience.
 
 That changed with two prayers: the prayer for healing and the prayer for mourners. Although solemn, I also found joy in them. In none of the spaces I had been in before had I seen such beauty in a community coming together to support each other. I knew I was coming back.
 
-### Spring 2023 - What makes it hard for a newcomer to join in?
+### Spring 2023 - Humming one note can lower the barrier
 
 By then I was a community regular, sitting in the audience every week. That semester I went on a trip to LA that changed my course in the community.
 

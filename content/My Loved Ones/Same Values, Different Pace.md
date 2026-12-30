@@ -4,21 +4,21 @@ tags:
 ---
 My chosen sibling and I are family by choice. We are quite different, and that is where we learn best. Our values are similar, yet our methods of living them are so different. That is what I love.
 
-### Do you seek the thrill or the scenery?
+### They bike for the thrill, I hike for the scenery
 
 They push to keep themselves active. They love adventure and the thrill of mountain biking.
 
 I enjoy being outdoors too, but I enjoy the slow pace of hiking, to take in the scenery.
 
-### Do you act first or observe first?
+### They take life on with full force, I observe first
 
 The bike and the hike symbolize how we go about life. They take life on with full force. I tend to take a step back and [[In Pursuit of Collaboration|observe my surroundings]] before taking course.
 
-### Who encourages you when you halt too long?
+### They push me to act when I halt too long
 
 They push me to follow my passions. When I am halting for too long, they encourage me to take action, both through words of affirmation and through example.
 
-### Whose understanding of the world adjusts yours?
+### Their understanding of the world adjusts mine
 
 We started living together in high school, and since then I have learned so much about another person's world. I love to [[Learn about another with curiosity through open-ended questions|learn from their understanding]] of the world, so it adjusts mine.
 

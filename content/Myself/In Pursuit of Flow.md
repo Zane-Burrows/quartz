@@ -6,11 +6,11 @@ tags:
 
 Welcome to In Pursuit of Flow. To live for myself is to stay in the moment, to challenge my mind, and to enjoy the time given to me.
 
-### Where does your mind go when it isn't focused?
+### With flow, I am here instead of in anxious thoughts
 
 Without flow, I would be directed towards anxious thoughts. With it, I am here, fully focused on what is in front of me.
 
-### When do you feel focused and accomplished?
+### I'm chasing two feelings: focused and accomplished
 
 When I [[chase a feeling]] on my own, I am looking for two: focused and accomplished.
 
@@ -18,13 +18,13 @@ I feel focused when I am journaling or learning a new song. It challenges my min
 
 I feel accomplished after a successful flow session, when I am satisfied with how much I have challenged my brain in the task.
 
-### What role does music play in your day?
+### Music can be the activity or sit alongside it
 
 **Music as the activity** is learning a new song. Making music engages my mind and body together.
 
 **Music alongside the activity** fills in what the task leaves free. An upbeat song holds my mind while I strength train, instrumental lofi occupies my body while I journal, and music fills the down time while I cook.
 
-### What helps you return when you are pulled out?
+### A break and a song bring me back
 
 Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Music helps cue the start of a task, part of how I [[build out routine]].
 

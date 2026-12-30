@@ -6,15 +6,15 @@ My partner and I share similar values in our [[Access points in my religious com
 
 These values guide our lives, and how we wish to repair the world through our careers.
 
-### Which one person could you start with?
+### Repair starts with one person
 
 It starts with one person. One person affects a few, those few affect the next, and it compounds, similar to [Steal Like an Artist](https://austinkleon.com/steal/).
 
-### What does justice look like in your life?
+### Justice can be an act of service or a gift
 
 Justice can be performed through [[Lowering the Barrier|acts of service or gifts]]. By contributing anonymously to causes, one repairs the world.
 
-### Which conversations spark your curiosity?
+### I learn through conversation
 
 This is how I learn, through conversation. The conversation drives natural curiosity and gives real-time feedback on confusing topics.
 

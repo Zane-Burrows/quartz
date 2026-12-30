@@ -6,7 +6,7 @@ tags:
 
 Welcome to In Pursuit of Interdependence. To live for my loved ones is to rely on them, to let them rely on me, and to remember that how one of us is doing touches the other.
 
-### Who keeps your fire alight?
+### Close together, we keep the fire alight
 
 Relying on another is like lighting a fire, an analogy that comes from [The Golden Rule of Singing Together](https://www.youtube.com/watch?v=dhVmRVcyLfg). The golden rule there is to get close. Logs that sit together can build a bonfire, and logs pulled apart soon go out.
 
@@ -22,7 +22,7 @@ My parents are my safe base, giving me the freedom to explore and return: [[Arou
 
 This closeness reaches into community too, and into how I hope to live [[In Pursuit of Collaboration]].
 
-### When do you feel content, and when do you feel loved?
+### I'm chasing two feelings: content and loved
 
 When I [[chase a feeling]] with the people I love, I am looking for two: content and loved.
 
@@ -30,7 +30,7 @@ I feel content when I am sitting on the couch with my partner, drinking our morn
 
 I feel supported, and so loved, when I am going through a major milestone and the people around me are there by my side.
 
-### What kind of time do you share with the people you love?
+### Active time expands our love maps, passive time sustains them
 
 There are two types of time: active and passive.
 
@@ -38,7 +38,7 @@ There are two types of time: active and passive.
 
 **Passive time** is enjoying each other's company while doing separate activities, a kind of parallel play. It sustains the love maps we have already drawn.
 
-### How do you show up for someone?
+### Sometimes showing up is simply being there
 
 Sometimes showing up is simply being there, quietly. Sometimes it is reassurance through words of affirmation, and sometimes it is offering resources or acts of service. In the language of the [Social Support Interaction Coding System](https://www.researchgate.net/publication/279623884_The_social_support_interaction_coding_system_SSICS), words of affirmation are Positive Emotional support, and acts of service are Positive Instrumental support.
 

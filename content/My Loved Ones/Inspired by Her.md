@@ -4,11 +4,11 @@ tags:
 ---
 My partner inspires me, through her passion and through her direction in life.
 
-### Whose passion inspires you?
+### Her passion reminds me of the beauty of creation
 
 When she talks about music, I am inspired by her passion. She reminds me of the beauty of creation and the importance of [[In Pursuit of Flow|flow state]].
 
-### Who are you proud of, and why?
+### She goes against the grain to help others
 
 I am proud of her strength and her direction in life. It is inspiring to see her go against the grain to help others in purposes she finds meaningful. She is silently resilient, and it shows.
 

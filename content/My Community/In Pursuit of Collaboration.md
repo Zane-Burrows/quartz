@@ -4,12 +4,12 @@ tags:
 ---
 > collaboration - the process of two or more people sharing knowledge to create something
 
-### When do you [[chase a feeling|feel]] inspired or in awe?
+### I'm [[chase a feeling|chasing two feelings]]: inspired and awe
 
 - Inspired - Learning the backstory of successful collaboration
 - Awe - Witnessing a community in harmony
 
-### What lights your spark?
+### Inspiration is the spark, awe is the fire
 
 Inspiration is lighting the spark of the fire. Awe is looking upon the fire with pride.
 
@@ -18,7 +18,7 @@ Inspiration is lighting the spark of the fire. Awe is looking upon the fire with
 
 One person's story inspires the next - [Steal Like an Artist](https://austinkleon.com/steal/) by Austin Kleon
 
-### Do you listen before you build?
+### I listen before I build
 
 Explore the needs of the people
 
@@ -27,7 +27,7 @@ Explore the needs of the people
 3. Gather - Build a knowledge base of what people actually need
 4. Focus - Determine three pain points
 
-### When have you listened before taking a lead?
+### I listened for years before I took a lead
 
 I listened before building when I entered my new religious community. I aimed to be respectful of its culture before officially joining myself. I wanted to take on the responsibility with full understanding.
 
@@ -37,7 +37,7 @@ I felt welcomed, but [[Access points in my religious community|one trip]] was tr
 
 Now that I am officially in the community, I feel free to take up space. I have spent more than half a decade learning and absorbing.
 
-### Do you go deep with a few people, or wide with many?
+### I work in depth as a therapist, in breadth in my community
 
 - Therapist - Working in depth with a few people
 - Religious community - Working in breadth, creating meaning for several people
