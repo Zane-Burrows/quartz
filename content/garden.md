@@ -20,10 +20,10 @@ stages:
     - Safe to Be Vulnerable
     - Same Values, Different Pace
     - Trusted to Question
-    - Two Trains on Winding Paths
   # Connections built out, and revisited at least three times
   sunset:
     - Friends as Foundation
+    - Two Trains on Winding Paths
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 2
