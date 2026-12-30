@@ -9,9 +9,9 @@ stages:
   # Converted to prose
   high noon:
     - Access points in my religious community
-    - Always Rushing with a Bandaid
     - build out routine
     - chase a feeling
+    - Dancing and Singing Together
     - Fearless with Words
     - In Pursuit of Flow
     - In Pursuit of Interdependence
@@ -27,9 +27,9 @@ stages:
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 2
-  Always Rushing with a Bandaid: 2
   build out routine: 2
   chase a feeling: 3
+  Dancing and Singing Together: 2
   Fearless with Words: 0
   flow: 1
   Friends as Foundation: 5

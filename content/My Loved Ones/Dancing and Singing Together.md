@@ -1,6 +1,9 @@
 ---
 tags:
   - live-for-my-loved-ones
+aliases:
+  - My Loved Ones/Free to Be Ourselves
+  - My Loved Ones/Always Rushing with a Bandaid
 ---
 My sister keeps me laughing.
 
