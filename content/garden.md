@@ -9,10 +9,10 @@ stages:
   # Converted to prose
   high noon:
     - Access points in my religious community
+    - Always Rushing with a Bandaid
     - build out routine
     - chase a feeling
     - Fearless with Words
-    - Free to Be Ourselves
     - In Pursuit of Flow
     - In Pursuit of Interdependence
     - Inspired by Her
@@ -27,11 +27,11 @@ stages:
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
 revisited:
   Access points in my religious community: 2
+  Always Rushing with a Bandaid: 2
   build out routine: 2
   chase a feeling: 3
   Fearless with Words: 0
   flow: 1
-  Free to Be Ourselves: 2
   Friends as Foundation: 5
   In Pursuit of Collaboration: 2
   In Pursuit of Flow: 1

@@ -14,7 +14,7 @@ When my flame is low, someone else's can keep the fire alight. When another's fl
 
 My childhood best friend and I rely on each other from separate paths, like two trains connected by nodes that flex: [[Two Trains on Winding Paths]].
 
-My sister and I are free to be ourselves around each other: [[Free to Be Ourselves]].
+My sister and I are free to be ourselves around each other: [[Dancing and Singing Together]].
 
 My chosen sibling and I share similar values and live them at our own pace: [[Same Values, Different Pace]].
 
