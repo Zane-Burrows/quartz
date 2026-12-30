@@ -8,17 +8,17 @@ My partner and I are friends first. We were friends for two years before we beca
 
 We support each other, we enjoy each other's company, and we push each other towards our goals.
 
-### How we enjoy each other's company
+### Whose company do you enjoy, even doing separate things?
 
 Coming home to my partner after a long day signals that the day's work is over. Some evenings are parallel play, enjoying each other's company while doing separate activities. Other times we dance and sing together, because we are [[Safe to Be Vulnerable|safe to be vulnerable]].
 
-### How we support each other
+### What small action says you care?
 
 We are a team. Small actions, like a reassuring smile, are how we check in on each other and build interdependence.
 
 We support each other through nature walks, journaling, and [[Learn about another with curiosity through open-ended questions|listening]] to each other's passions. She lights up about making music and dietetics. I light up about mental health and its intersection with technology. When I listen, I am [[Inspired by Her|inspired by her]].
 
-### How she pushes me
+### Who pushes you towards your goals?
 
 She pushes me towards the goal of finishing my degree and starting my career. She listens with open ears to help me brainstorm ideas that I am passionate about.
 

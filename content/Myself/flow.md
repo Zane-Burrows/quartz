@@ -4,7 +4,7 @@ tags:
 ---
 [[flow]] - a mental state of total immersion, intense focus, and effortless engagement in an activity
 
-### Conditions for Flow
+### What challenges you just enough?
 
 ![[A state of flow - Austin Kleon.png]]
 *Illustrated by Austin Kleon*

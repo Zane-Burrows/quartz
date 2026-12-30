@@ -2,15 +2,15 @@
 
 When I am lost, I [[chase a feeling]], then I build out routine. The feeling reminds me what I value. Routine preserves my spoons for it.
 
-### Why I build routine
+### Which decisions cost you the most energy?
 
 Planning increases my decision fatigue. Routine reduces it. When I already know what comes next, I don't spend a spoon deciding.
 
-### Matching time to energy
+### When are you most alert, and when are you most calm?
 
 I am most alert in the morning and most calm at night, so I [match my time to my energy](https://zapier.com/blog/chronotype-productivity-schedule/). Creative work is for the early morning, cognitive work for the morning, and mechanical work for the afternoon. Later hours are for people.
 
-### A day with all three
+### Who is each part of your day for?
 
 **Morning: #live-for-myself**
 
@@ -24,7 +24,7 @@ My counseling classes are at fixed times, so this part of the day is already dec
 
 My partner and I check in daily. She asks, "What was your favorite part of today?" Other evenings are parallel play, enjoying each other's company while doing separate activities.
 
-### Moving from one part to the next
+### What tells you the day's work is over?
 
 Exercise helps me shift during the day. Coming home to my partner after a long day signals that the day's work is over, and my evening for loved ones begins.
 

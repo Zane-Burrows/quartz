@@ -5,7 +5,7 @@ tags:
 
 [[In Pursuit of Interdependence]] I show curiosity for another person through open-ended questions.
 
-### Closeness is built in stages
+### How well do you know someone's inner world?
 
 Build - [Reciprocal self disclosure](https://journals.sagepub.com/doi/epdf/10.1177/0146167297234003) (Arthur Aron)
 - Discovered through: [Tea for Two | Jubilee](https://youtu.be/RKu6hTp2lHo?si=WJNqKatQXbPnPYa_)
@@ -22,14 +22,14 @@ Maintain - [Love maps](https://www.gottman.com/blog/how-to-build-love-maps) (Got
 
 Aron's 36 Questions builds the map quickly. Love maps keep it current.
 
-### Open-ended questions explore, listening skills encourage
+### Do your questions invite a story?
 
 - Open-ended question - invites a story rather than a yes or no. Starts with what, how, or tell me about
 - Encourager - a short prompt that demonstrates you are listening. "mhms" or head nods
 - Content reflection - restate what they said in your own words, then let them correct you. 
 - Summarizing - pulls together multiple themes and key points across the conversation
 
-### My favorite question
+### What would your ideal Tuesday look like?
 
 "What would your ideal Tuesday look like?"
 
