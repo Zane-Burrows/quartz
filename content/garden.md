@@ -7,7 +7,6 @@ stages:
   high noon:
     - Access points in my religious community
     - Around the Dinner Table
-    - build out routine
     - chase a feeling
     - Dancing and Singing Together
     - Fearless with Words
@@ -24,6 +23,7 @@ stages:
     - Trusted to Question
   # Connections built out, and revisited at least three times
   sunset:
+    - build out routine
     - Friends as Foundation
     - Two Trains on Winding Paths
 # How many times each note has been changed since December 28, 2026. Three changes count toward sunset.
