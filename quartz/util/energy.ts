@@ -43,14 +43,15 @@ export const MAX_AWAKE = 20
 
 const PARTS = ["Waking up", "First peak", "The dip", "Second wind", "Winding down"]
 
+const PERSONAL = "Personal time and reflection"
 const CREATIVE = "Creative work"
 const ADMINISTRATIVE = "Administrative work"
 const FOCUS = "Focus work"
 
 const ACTIVITIES: Record<Rhythm, string[]> = {
-  morning: [CREATIVE, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
-  between: [CREATIVE, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
-  night: [ADMINISTRATIVE, ADMINISTRATIVE, CREATIVE, FOCUS, "Creative work, then rest"],
+  morning: [PERSONAL, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
+  between: [PERSONAL, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
+  night: [PERSONAL, ADMINISTRATIVE, CREATIVE, FOCUS, "Creative work, then rest"],
 }
 
 /** Hours after waking when the body clock is at its highest. */
