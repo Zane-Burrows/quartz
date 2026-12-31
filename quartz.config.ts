@@ -26,7 +26,8 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "google",
+      tagId: "G-SMPEQ898N0",
     },
     locale: "en-US",
     baseUrl: "burrowsnotes.com",
