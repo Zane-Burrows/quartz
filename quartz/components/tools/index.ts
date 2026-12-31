@@ -1,5 +1,6 @@
 import { GardenTool } from "./types"
 import EnergyCalculator from "./EnergyCalculator"
+import FamilyTree from "./FamilyTree"
 
 /**
  * Every garden tool, by the name its page uses in `tool:`.
@@ -13,4 +14,5 @@ import EnergyCalculator from "./EnergyCalculator"
  */
 export const tools: Record<string, GardenTool> = {
   energy: EnergyCalculator,
+  "family-tree": FamilyTree,
 }
