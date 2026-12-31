@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
   header: [
     Component.SiteNav({
-      links: ["garden", "Garden-Tools/index", "chase-a-feeling", "build-out-routine"],
+      links: ["garden", "Garden-Tools/index", "chase-a-feeling"],
     }),
   ],
   afterBody: [
