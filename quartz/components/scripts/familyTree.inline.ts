@@ -42,15 +42,13 @@ const LINE = 25
 const NARROW = 560
 const pen = document.createElement("canvas").getContext("2d")!
 
-/** Breaks a name into lines, and sizes the shape around them. */
-function measure(node: TreeNode, unit: number, longest = 190): Size {
-  if (node.kind === "you") return { w: 140 * unit, h: 2, lines: [] }
-  const most = longest * unit
-  pen.font = `${TEXT * unit}px ${FONT}`
+/** Breaks words into lines no wider than the space they have. */
+function wrap(text: string, most: number, font: string) {
+  pen.font = font
   const width = (s: string) => pen.measureText(s).width
   const lines: string[] = []
   let line = ""
-  for (const word of node.label.split(/\s+/)) {
+  for (const word of text.trim().split(/\s+/)) {
     if (line && width(`${line} ${word}`) > most) {
       lines.push(line)
       line = ""
@@ -64,11 +62,14 @@ function measure(node: TreeNode, unit: number, longest = 190): Size {
     }
   }
   lines.push(line)
-  return {
-    w: Math.ceil(Math.max(...lines.map(width))) + 38 * unit,
-    h: (lines.length * LINE + 19) * unit,
-    lines,
-  }
+  return { lines, width: Math.max(...lines.map(width)) }
+}
+
+/** Sizes the shape around a name. */
+function measure(node: TreeNode, unit: number, longest = 190): Size {
+  if (node.kind === "you") return { w: 140 * unit, h: 2, lines: [] }
+  const { lines, width } = wrap(node.label, longest * unit, `${TEXT * unit}px ${FONT}`)
+  return { w: Math.ceil(width) + 38 * unit, h: (lines.length * LINE + 19) * unit, lines }
 }
 
 const personNode = (p: Person, chosen?: number): TreeNode => ({
@@ -99,14 +100,68 @@ function treeNode(tree: FamilyTree, chosen?: number, only?: Person): TreeNode {
   }
 }
 
+interface Words {
+  text: string
+  font: string
+  color: string
+  x: number
+  y: number
+}
+
+/** The reader's own words, set below the tree: each question, then what they wrote. */
+function writtenWords(tree: FamilyTree, width: number) {
+  const words: Words[] = []
+  const COLUMN = 260
+  const GAP = 40
+  let y = 0
+  const write = (
+    text: string,
+    x: number,
+    at: number,
+    font: string,
+    color: string,
+    room: number,
+  ) => {
+    const { lines } = wrap(text, room, font)
+    lines.forEach((line, i) => words.push({ text: line, font, color, x, y: at + i * LINE }))
+    return at + lines.length * LINE
+  }
+  const heading = (text: string) => {
+    y = write(text, width / 2, y, `26px ${FONT}`, "--dark", width) + 21
+  }
+
+  const loved = everyone(tree.people).filter((p) => p.love.trim())
+  if (loved.length > 0) heading("What I love about their work")
+  for (let i = 0; i < loved.length; i += 3) {
+    const row = loved.slice(i, i + 3)
+    const left = (width - (row.length - 1) * (COLUMN + GAP)) / 2
+    const ends = row.map((p, n) => {
+      const x = left + n * (COLUMN + GAP)
+      const below = write(p.name, x, y, `${TEXT}px ${FONT}`, "--maroon", COLUMN)
+      return write(p.love, x, below + 3, `italic ${TEXT}px ${FONT}`, "--dark", COLUMN)
+    })
+    y = Math.max(...ends) + 28
+  }
+  if (tree.own.trim()) {
+    if (loved.length > 0) y += 16
+    heading("What I will carry into my own work")
+    y = write(tree.own, width / 2, y, `italic ${TEXT}px ${FONT}`, "--dark", 560) + 28
+  }
+  return { words, height: y }
+}
+
 function savePicture(tree: FamilyTree, colors: (name: string) => string) {
   const scale = 2
   const margin = 72
   const drawing = drawTree(treeNode(tree), 860, (n) => measure(n, 1))
   const top = 150
+  const { words, height } = writtenWords(tree, drawing.width)
+  // Below the ground: "Me", then a thin line, then the words.
+  const rule = drawing.height + 84
+  const foot = words.length > 0 ? rule + 50 + height + 24 : drawing.height + 96
   const canvas = document.createElement("canvas")
   canvas.width = (drawing.width + margin * 2) * scale
-  canvas.height = (top + drawing.height + 150) * scale
+  canvas.height = (top + foot + 54) * scale
   const c = canvas.getContext("2d")!
   c.scale(scale, scale)
   c.fillStyle = colors("--light")
@@ -150,9 +205,19 @@ function savePicture(tree: FamilyTree, colors: (name: string) => string) {
       c.fillText(line, p.x, p.y + (i - (p.lines.length - 1) / 2) * LINE + 1),
     )
   }
+  if (words.length > 0) {
+    c.strokeStyle = colors("--lightgray")
+    c.lineWidth = 1
+    c.stroke(new Path2D(`M0 ${rule} H${drawing.width}`))
+  }
+  for (const { text, font, color, x, y } of words) {
+    c.fillStyle = colors(color)
+    c.font = font
+    c.fillText(text, x, rule + 50 + y)
+  }
   c.fillStyle = colors("--gray")
   c.font = `italic ${TEXT}px ${FONT}`
-  c.fillText(location.hostname, middle - margin, drawing.height + 96)
+  c.fillText(location.hostname, middle - margin, foot)
 
   const link = document.createElement("a")
   link.href = canvas.toDataURL("image/png")
@@ -171,7 +236,7 @@ function setUp(tool: HTMLElement) {
   const remove = get<HTMLButtonElement>(".remove")
   const form = get<HTMLFormElement>("form")
   const name = get<HTMLInputElement>("form input")
-  const own = get<HTMLInputElement>(".own input")
+  const own = get<HTMLTextAreaElement>(".own textarea")
   const keep = get<HTMLButtonElement>(".keep")
   const status = get(".status [role=status]")
   const undo = get<HTMLButtonElement>(".undo")
@@ -299,10 +364,12 @@ function setUp(tool: HTMLElement) {
     return svg
   }
 
-  /** Lets the box grow with the words in it. */
+  /** Lets each box grow with the words in it. */
   const fit = () => {
-    love.style.height = "auto"
-    love.style.height = `${love.scrollHeight + 2}px`
+    for (const box of [love, own]) {
+      box.style.height = "auto"
+      box.style.height = `${box.scrollHeight + 2}px`
+    }
   }
 
   function render() {
@@ -377,6 +444,7 @@ function setUp(tool: HTMLElement) {
       : ""
 
     if (own.value !== tree.own) own.value = tree.own
+    fit()
     const empty = tree.people.length === 0 && !tree.own
     get(".example").hidden = !empty
     get(".over").hidden = empty
@@ -417,9 +485,12 @@ function setUp(tool: HTMLElement) {
     if (isKept) store()
   })
 
+  own.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") e.preventDefault()
+  })
   own.addEventListener("input", () => {
     typed()
-    tree.own = own.value
+    tree.own = own.value.replace(/\s*\n\s*/g, " ")
     changed()
   })
 

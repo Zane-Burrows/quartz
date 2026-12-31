@@ -99,8 +99,10 @@ export interface Drawing {
 interface Spacing {
   level: number
   gap: number
-  /** How far every second name in a row is raised, so that long names can overlap sideways. */
-  stagger: number
+  /** How far a name is raised above the row, so that long names can overlap sideways. */
+  raise: (index: number, row: TreeNode[]) => number
+  /** Whether a branch grows to the right of the name below it, instead of around it. */
+  lean: boolean
 }
 
 /** The space a name takes up, and the upright part of the branch that leads to it. */
@@ -125,7 +127,7 @@ function arrange(
   node.kids.forEach((kid, i) => {
     const branch = arrange(kid, depth + 1, measure, space)
     const root = branch[0]
-    const rise = space.level + (i % 2 === 1 ? space.stagger : 0)
+    const rise = space.level + space.raise(i, node.kids)
     for (const p of branch) p.y -= rise
 
     let x = -Infinity
@@ -144,7 +146,8 @@ function arrange(
   })
 
   if (roots.length > 0) {
-    const middle = (roots[0].x + roots[roots.length - 1].x) / 2
+    const last = space.lean && depth > 0 ? roots[0] : roots[roots.length - 1]
+    const middle = (roots[0].x + last.x) / 2
     for (const p of set) p.x -= middle
   }
   return [self, ...set]
@@ -158,21 +161,30 @@ export function drawTree(
   unit = 1,
 ): Drawing {
   const EDGE = 4 * unit
-  const attempt = (stagger: number) => {
-    const placed = arrange(root, 0, measure, {
-      level: (stagger ? 112 : 128) * unit,
-      gap: 14 * unit,
-      stagger: stagger * unit,
-    })
+  const attempt = (level: number, raise: Spacing["raise"], lean = false) => {
+    const placed = arrange(root, 0, measure, { level: level * unit, gap: 14 * unit, raise, lean })
     const left = Math.min(...placed.map((p) => p.x - p.w / 2)) - EDGE
     const right = Math.max(...placed.map((p) => p.x + p.w / 2)) + EDGE
     return { placed, left, right }
   }
-  let result = attempt(0)
+  let result = attempt(128, () => 0)
   if (result.right - result.left > room) {
     // Raised far enough to clear the name beside it.
     const names = result.placed.filter((p) => p.node.kind === "person" || p.node.kind === "add")
-    result = attempt(Math.max(...names.map((p) => p.h), 0) / unit + 16)
+    const step = Math.max(...names.map((p) => p.h), 0) + 16 * unit
+    // The first name climbs highest, so that no branch passes behind a name on its way up.
+    const stairs: Spacing["raise"] = (i, row) =>
+      row.some((n) => n.kind === "own") ? 0 : (row.length - 1 - i) * step
+    // High enough for those branches to pass over the reader's own.
+    const own = result.placed.find((p) => p.node.kind === "own")
+    const over = Math.max(112, own ? own.h / unit + 30 : 0)
+    const others = [
+      attempt(112, (i) => (i % 2) * step),
+      attempt(over, stairs),
+      attempt(over, stairs, true),
+    ]
+    const wide = ({ left, right }: typeof result) => Math.max(right - left, room)
+    result = others.reduce((best, next) => (wide(next) < wide(best) ? next : best))
   }
 
   const { placed, left, right } = result

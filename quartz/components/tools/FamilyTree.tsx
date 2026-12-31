@@ -45,7 +45,7 @@ const FamilyTree: GardenTool = () => (
       <h2>Start your own branch</h2>
       <label>
         <span>What will you carry from them into your own work?</span>
-        <input type="text" maxLength={80} placeholder="I will..." autocomplete="off" />
+        <textarea rows={1} maxLength={80} placeholder="I will..." autocomplete="off" />
       </label>
     </div>
 
