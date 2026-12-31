@@ -163,7 +163,7 @@ document.addEventListener("nav", () => {
     )
 
     const best = parts.find((part) => part.best)!
-    protect.textContent = `Tomorrow, protect ${span(day.wake + best.start, day.wake + best.end)} for one thing that needs your full attention.`
+    protect.textContent = `Tomorrow, protect ${span(day.wake + best.start, day.wake + best.end)} for your focus work.`
 
     const kept = readKept()
     const same = !!kept && JSON.stringify(kept) === JSON.stringify(day)

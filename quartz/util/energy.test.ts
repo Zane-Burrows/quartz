@@ -18,6 +18,16 @@ describe("energy", () => {
     assert.strictEqual(parts.find((p) => p.best)?.name, "First peak")
   })
 
+  test("the hours to protect are always for focus work", () => {
+    for (const rhythm of RHYTHMS) {
+      const best = energyOf({ wake: 7, bed: 23, rhythm }).parts.filter((p) => p.best)
+      assert.deepStrictEqual(
+        best.map((p) => p.activity),
+        ["Focus work"],
+      )
+    }
+  })
+
   test("every allowed day has five parts in order, and fills the day", () => {
     for (const rhythm of RHYTHMS) {
       for (let wake = 0; wake < 24; wake += 0.5) {
@@ -36,7 +46,7 @@ describe("energy", () => {
     }
   })
 
-  test("night people do their hardest thinking in the second wind", () => {
+  test("night people do their focus work in the second wind", () => {
     const night = energyOf({ wake: 9, bed: 1, rhythm: "night" })
     assert.strictEqual(night.parts.find((p) => p.best)?.name, "Second wind")
     assert.ok(night.at(night.secondWind) > night.at(night.firstPeak))

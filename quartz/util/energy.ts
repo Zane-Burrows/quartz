@@ -23,7 +23,7 @@ export interface Part {
   /** Hours after waking. */
   start: number
   end: number
-  /** The hours to protect for the hardest thinking. */
+  /** The hours to protect for focus work. */
   best: boolean
 }
 
@@ -43,28 +43,14 @@ export const MAX_AWAKE = 20
 
 const PARTS = ["Waking up", "First peak", "The dip", "Second wind", "Winding down"]
 
+const CREATIVE = "Creative work"
+const ADMINISTRATIVE = "Administrative work"
+const FOCUS = "Focus work"
+
 const ACTIVITIES: Record<Rhythm, string[]> = {
-  morning: [
-    "Plan what matters most",
-    "Writing and analysis",
-    "Brainstorm and outline",
-    "Admin and meetings",
-    "Loved ones, then rest",
-  ],
-  between: [
-    "Brainstorm and outline",
-    "Writing and analysis",
-    "A short walk, then ideas",
-    "Admin and light tasks",
-    "Loved ones, then rest",
-  ],
-  night: [
-    "Light, easy tasks",
-    "Admin and planning",
-    "Brainstorm and outline",
-    "Writing and analysis",
-    "Loose ideas, then rest",
-  ],
+  morning: [CREATIVE, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
+  between: [CREATIVE, FOCUS, CREATIVE, ADMINISTRATIVE, "Loved ones, then rest"],
+  night: [ADMINISTRATIVE, ADMINISTRATIVE, CREATIVE, FOCUS, "Creative work, then rest"],
 }
 
 /** Hours after waking when the body clock is at its highest. */
@@ -121,7 +107,7 @@ export function energyOf(day: Day): Energy {
     Math.min(half(windEnds), length - 1),
     length,
   ]
-  const hardest = day.rhythm === "night" ? 3 : 1
+  const focus = day.rhythm === "night" ? 3 : 1
 
   return {
     length,
@@ -134,7 +120,7 @@ export function energyOf(day: Day): Energy {
       activity: ACTIVITIES[day.rhythm][i],
       start: edges[i],
       end: edges[i + 1],
-      best: i === hardest,
+      best: i === focus,
     })),
   }
 }
