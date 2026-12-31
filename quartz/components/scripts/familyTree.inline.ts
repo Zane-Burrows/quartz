@@ -21,6 +21,7 @@ const KEPT = "garden-tools:family-tree"
 
 const EXAMPLE = JSON.stringify({
   example: true,
+  own: "I will carry their passion for learning into my work",
   people: [
     { name: "Dr. Rosinbum", love: "Introduction to academia, and an impressive public speaker" },
     {
