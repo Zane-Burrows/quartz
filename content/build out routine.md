@@ -8,7 +8,7 @@ Planning increases my decision fatigue. Routine reduces it. When I already know 
 
 ### I match my time to my energy
 
-I am most alert in the morning and most calm at night, so I [match my time to my energy](https://zapier.com/blog/chronotype-productivity-schedule/). Creative work is for the early morning, cognitive work for the morning, and mechanical work for the afternoon. Later hours are for people.
+I am most alert in the morning and most calm at night, so I [match my time to my energy](https://zapier.com/blog/chronotype-productivity-schedule/). The early morning is for personal time and reflection, the morning for focus work, the early afternoon for creative work, and the late afternoon for administrative work. Later hours are for people.
 
 ### My day has time for myself, my community and my loved ones
 
