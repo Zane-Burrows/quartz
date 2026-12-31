@@ -11,6 +11,7 @@ import { FullSlug } from "./path"
  */
 
 export const GARDEN = "garden" as FullSlug
+export const TOOLS = "Garden-Tools/index" as FullSlug
 const FEELINGS = "chase-a-feeling"
 
 export const STAGES = ["sunrise", "high noon", "sunset"] as const
@@ -88,8 +89,12 @@ export function pillarLabel(f: File, pillars: Pillar[]): { label: string; accent
   }
 }
 
-/** A growing note, as opposed to the home page and the garden index. */
-export const isNote = (f: File) => f.slug !== "index" && f.slug !== GARDEN && !isFolderIndex(f)
+/** A page in Garden Tools, which names its tool in the frontmatter. */
+export const isTool = (f: File) => typeof f.frontmatter?.tool === "string"
+
+/** A growing note, as opposed to the home page, the garden index and the garden tools. */
+export const isNote = (f: File) =>
+  f.slug !== "index" && f.slug !== GARDEN && !isFolderIndex(f) && !isTool(f)
 
 export function getStage(f: File, files: File[]): Stage | undefined {
   const own = normalize(String(f.frontmatter?.stage ?? ""))

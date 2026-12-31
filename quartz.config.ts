@@ -74,7 +74,7 @@ const config: QuartzConfig = {
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
       Plugin.ContentPage({ pageBody: Component.GardenContent() }),
-      Plugin.FolderPage(),
+      Plugin.FolderPage({ pageBody: Component.GardenFolder() }),
       Plugin.ContentIndex({
         enableSiteMap: true,
         enableRSS: true,

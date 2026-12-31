@@ -14,10 +14,14 @@ import {
   getPillars,
   getPrompt,
   isNote,
+  isTool,
   noteTitle,
   text,
 } from "../../util/garden"
 import { NoteCard, stageName } from "./shared"
+import { ToolPage } from "./ToolPage"
+import { tools } from "../tools"
+import { concatenateResources } from "../../util/resources"
 // @ts-ignore
 import script from "../scripts/garden.inline"
 
@@ -201,8 +205,13 @@ export default (() => {
     if (props.fileData.slug === "index") return <Home {...props} />
     if (props.fileData.slug === GARDEN && bySlug(props.allFiles, GARDEN))
       return <Garden {...props} />
+    if (isTool(props.fileData)) return <ToolPage {...props} />
     return <Note {...props} Content={Content} />
   }
-  GardenContent.afterDOMLoaded = script
+  GardenContent.css = concatenateResources(...Object.values(tools).map((tool) => tool.css))
+  GardenContent.afterDOMLoaded = concatenateResources(
+    script,
+    ...Object.values(tools).map((tool) => tool.afterDOMLoaded),
+  )
   return GardenContent
 }) satisfies QuartzComponentConstructor

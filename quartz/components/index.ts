@@ -30,6 +30,7 @@ import AboutNote from "./garden/AboutNote"
 import LinkedFrom from "./garden/LinkedFrom"
 import GardenFooter from "./garden/GardenFooter"
 import GardenContent from "./garden/GardenContent"
+import GardenFolder from "./garden/GardenFolder"
 
 export {
   ArticleTitle,
@@ -63,4 +64,5 @@ export {
   LinkedFrom,
   GardenFooter,
   GardenContent,
+  GardenFolder,
 }

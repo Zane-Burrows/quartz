@@ -6,7 +6,11 @@ const isDesigned = (slug?: string) => slug === "index" || slug === "garden"
 // components shared across all pages
 export const sharedPageComponents: SharedLayout = {
   head: Component.Head(),
-  header: [Component.SiteNav({ links: ["garden", "chase-a-feeling", "build-out-routine"] })],
+  header: [
+    Component.SiteNav({
+      links: ["garden", "Garden-Tools/index", "chase-a-feeling", "build-out-routine"],
+    }),
+  ],
   afterBody: [
     Component.ConditionalRender({
       component: Component.LinkedFrom(),
