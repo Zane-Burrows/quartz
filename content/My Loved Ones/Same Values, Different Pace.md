@@ -6,11 +6,7 @@ My chosen sibling and I are family by choice. We are quite different, and that i
 
 ### They bike for the thrill, I hike for the scenery
 
-They push to keep themselves active. They love adventure and the thrill of mountain biking.
-
-I enjoy being outdoors too, but I enjoy the slow pace of hiking, to take in the scenery.
-
-### They take life on with full force, I observe first
+They push to keep themselves active, and they love adventure and the thrill of mountain biking. I enjoy the slow pace of hiking, to take in the scenery.
 
 The bike and the hike symbolize how we go about life. They take life on with full force. I tend to take a step back and [[In Pursuit of Collaboration|observe my surroundings]] before taking course.
 
@@ -30,6 +26,6 @@ Two people can hold similar values and live them in very different ways. The dif
 
 Taking a step back helps me choose my course. When I halt there for too long, someone who lives at a different pace can encourage me to begin.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> Think of someone who shares your values but lives them differently. Ask them what they love about their way.
+> What have you learned from someone who lives differently than you?

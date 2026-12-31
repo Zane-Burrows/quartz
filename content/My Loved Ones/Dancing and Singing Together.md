@@ -33,6 +33,6 @@ This relationship is one way I am [[In Pursuit of Interdependence]].
 
 I am free to be myself around someone who meets me without judgment. Through several life transitions, my sister didn't ask any questions. She showed up.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> When do you feel free to be yourself, even if it is only when you are alone? Give yourself five minutes of that today.
+> When do you feel free to be yourself?

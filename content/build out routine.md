@@ -18,20 +18,16 @@ I journal first, with my coffee, because it is the hardest habit to start. Then 
 
 **Mid-day: #live-for-my-community**
 
-My counseling classes are at fixed times, so this part of the day is already decided for me. Learning to become a better counselor is one way I live for my community. Improving administrative systems is another.
+My counseling classes are at fixed times, so this part of the day is already decided for me. Learning to become a better counselor is one way I live for my community. Exercise helps me shift during the day.
 
 **Evening: #live-for-my-loved-ones**
 
-My partner and I check in daily. She asks, "What was your favorite part of today?" Other evenings are parallel play, enjoying each other's company while doing separate activities.
-
-### Exercise and coming home help me shift
-
-Exercise helps me shift during the day. Coming home to my partner after a long day signals that the day's work is over, and my evening for loved ones begins.
+Coming home to my partner signals that the day's work is over. We check in daily. She asks, "What was your favorite part of today?" Other evenings are parallel play, enjoying each other's company while doing separate activities.
 
 ### What I learned
 
 Instead of pushing further, I go with the river and lean on a strength I already have. I am a morning person, so my morning is sacred. I journal to regulate my nervous system before the day begins.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> What time of day comes naturally to you? Tomorrow, keep ten minutes of it for something that steadies you.
+> What time of day feels most like your own?

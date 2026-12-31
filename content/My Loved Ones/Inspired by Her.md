@@ -10,14 +10,20 @@ When she talks about music, I am inspired by her passion. She reminds me of the 
 
 ### She goes against the grain to help others
 
-I am proud of her strength and her direction in life. It is inspiring to see her go against the grain to help others in purposes she finds meaningful. She is silently resilient, and it shows.
+I am proud of her strength and her direction in life. It is inspiring to see her go against the grain to help others in purposes she finds meaningful.
 
 Listening to her is one way we have [[Friends as Foundation|friendship as our foundation]].
+
+### She believes joy is the way to combat hatred
+
+She is silently resilient, in the way that she believes joy is the way to combat hatred. She reminds me to live that every day, such as through radical acceptance, an idea from therapy. Living joyfully as myself is the answer to hatred.
+
+It has helped me feel less easily rejected and less fearful of what others say, because I know the people close to me will accept me for my whole.
 
 ### What I learned
 
 She goes against the grain for purposes she finds meaningful. Seeing that, I feel more confident to be myself and follow my values rather than what the world expects of me.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> Think of one choice in front of you this week. What does the world expect of you, and what do you value?
+> How has someone you love changed the way you live?

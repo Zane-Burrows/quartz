@@ -30,6 +30,6 @@ This relationship is one way I am [[In Pursuit of Interdependence]].
 
 We build interdependence through small actions. A reassuring smile can be a whole check-in.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> What small thing do you already do that shows someone you care? Do it once today, with awareness.
+> What does friendship look like in your closest relationships?

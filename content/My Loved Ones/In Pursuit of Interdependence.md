@@ -10,7 +10,7 @@ Welcome to In Pursuit of Interdependence. To live for my loved ones is to rely o
 
 Relying on another is like lighting a fire, an analogy that comes from [The Golden Rule of Singing Together](https://www.youtube.com/watch?v=dhVmRVcyLfg). The golden rule there is to get close. Logs that sit together can build a bonfire, and logs pulled apart soon go out.
 
-When my flame is low, someone else's can keep the fire alight. When another's flame is low, I can offer my quiet presence, reassurance or resources.
+When my flame is low, someone else's can keep the fire alight. When another's flame is low, sometimes showing up is simply being there, quietly. Sometimes it is reassurance through words of affirmation, and sometimes it is offering resources or acts of service. The [Social Support Interaction Coding System](https://www.researchgate.net/publication/279623884_The_social_support_interaction_coding_system_SSICS) calls these emotional and instrumental support.
 
 My childhood best friend and I rely on each other from separate paths, like two trains connected by nodes that flex: [[Two Trains on Winding Paths]].
 
@@ -32,25 +32,14 @@ I feel supported, and so loved, when I am going through a major milestone and th
 
 ### Active time expands our love maps, passive time sustains them
 
-There are two types of time: active and passive.
-
-**Active time** is a date where we do one activity together. It expands our love maps, what we know about each other's inner worlds. This is where novel experiences, open-ended questions and self-disclosure live for me.
+**Active time** is a date where we do one activity together. It expands our love maps, what we know about each other's inner worlds. This is where [novel experiences](https://pubmed.ncbi.nlm.nih.gov/10707334/), open-ended questions and [self-disclosure](https://journals.sagepub.com/doi/epdf/10.1177/0146167297234003) live for me.
 
 **Passive time** is enjoying each other's company while doing separate activities, a kind of parallel play. It sustains the love maps we have already drawn.
-
-### Sometimes showing up is simply being there
-
-Sometimes showing up is simply being there, quietly. Sometimes it is reassurance through words of affirmation, and sometimes it is offering resources or acts of service. In the language of the [Social Support Interaction Coding System](https://www.researchgate.net/publication/279623884_The_social_support_interaction_coding_system_SSICS), words of affirmation are Positive Emotional support, and acts of service are Positive Instrumental support.
-
-### What I've been reading
-
-- [Aron et al., The Experimental Generation of Interpersonal Closeness](https://journals.sagepub.com/doi/epdf/10.1177/0146167297234003)
-- [Aron et al., Couples' shared participation in novel and arousing activities](https://pubmed.ncbi.nlm.nih.gov/10707334/)
 
 ### What I learned
 
 Sometimes my flame is low. Someone else's can keep the fire alight, and on another day I can do the same for them.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> How is your flame today? If it is low, spend a few minutes near someone you trust. If it is steady, offer someone your quiet presence.
+> How do the people you love show up for you?

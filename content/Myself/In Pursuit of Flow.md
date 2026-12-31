@@ -18,24 +18,18 @@ I feel focused when I am journaling or learning a new song. It challenges my min
 
 I feel accomplished after a successful flow session, when I am satisfied with how much I have challenged my brain in the task.
 
-### Music can be the activity or sit alongside it
+### Music brings me in, and brings me back
 
-**Music as the activity** is learning a new song. Making music engages my mind and body together.
+Sometimes music is the activity. Learning a new song engages my mind and body together.
 
-**Music alongside the activity** fills in what the task leaves free. An upbeat song holds my mind while I strength train, instrumental lofi occupies my body while I journal, and music fills the down time while I cook.
+Other times it fills in what the task leaves free. An upbeat song holds my mind while I strength train, and instrumental lofi occupies my body while I journal.
 
-### A break and a song bring me back
-
-Sometimes I am pulled out. Then I take a break to reset my brain's capacity. Music helps cue the start of a task, part of how I [[build out routine]].
-
-### Where this comes from
-
-- [[flow]]: Mihaly Csikszentmihalyi's conditions of clear goals, immediate feedback and a balance of challenge and skill, with an illustration by Austin Kleon
+When I am pulled out, I take a break to reset my brain's capacity. Then music helps cue the start of a task, part of how I [[build out routine]].
 
 ### What I learned
 
 I still get pulled out of flow. When it happens, I take a break, let music cue the start, and return.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> What already holds all of your attention? Choose one song to mark the start, and give it ten minutes today.
+> What holds all of your attention?

@@ -15,19 +15,9 @@ I felt great joy in curating a space for people to enjoy services and find their
 
 ### At home, doing the dishes lowers the barrier
 
-Doing the dishes for a loved one lowers their barrier to entry day to day. It helps them do what is meaningful to them.
+Doing the dishes for a loved one helps them do what is meaningful to them. When a loved one was following a new cooking routine, I bought them spices, because people often won't spoil themselves with the things that would significantly help them.
 
-This is one way I show up [[In Pursuit of Interdependence]].
-
-### A gift can make it easier to begin
-
-Often, people won't spoil themselves with the things that would significantly help them.
-
-A loved one is following a new cooking routine, so I bought them spices to lower that barrier to entry.
-
-### Helping one person feels equally meaningful
-
-At home the feeling is less intense than it is in my community, yet it feels equally meaningful. I know the person I am helping in depth, rather than many people I may not know as well.
+At home the feeling is less intense than it is in my community, yet it feels equally meaningful. I know the person I am helping in depth. This is one way I show up [[In Pursuit of Interdependence]].
 
 ### Support becomes justice when it is part of my routine
 
@@ -39,6 +29,6 @@ Support becomes justice when I make it an everyday part of my [[build out routin
 
 A service, a clean sink and a jar of spices can each lower a barrier. When helping is part of my every day, for many people or for one, support becomes justice.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> Think of someone who is starting something new. What small task or gift would make it easier for them to begin?
+> What makes it easier for you to begin something meaningful?

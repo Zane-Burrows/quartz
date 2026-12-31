@@ -24,6 +24,6 @@ We share these values as partners, with [[Friends as Foundation|friendship as ou
 
 Repair starts with one person. I don't have to reach everyone, because one person affects a few, and those few affect the next.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> Choose one person or cause you care about. What could you give this week without anyone knowing it was you?
+> What does repairing the world look like to you?

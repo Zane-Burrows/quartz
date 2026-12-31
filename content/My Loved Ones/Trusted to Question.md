@@ -24,6 +24,6 @@ This trust is part of how we push each other as [[Two Trains on Winding Paths|tw
 
 I understood my friend's life better once I lived part of it with them. Asking questions helped me see what I had missed.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> What part of a friend's life do you know little about? Ask them one question about it, or ask to join them for a day.
+> What helps you trust someone enough to question what you believe?

@@ -58,7 +58,7 @@ const DailyPrompt = ({ from, notes }: { from: File["slug"]; notes: File[] }) => 
   if (prompts.length === 0) return null
   return (
     <section class="daily-prompt">
-      <h2>Today’s small step</h2>
+      <h2>Today’s question</h2>
       {prompts.map(({ note, prompt }, i) => (
         <div class="prompt" hidden={i > 0}>
           <p>{prompt}</p>

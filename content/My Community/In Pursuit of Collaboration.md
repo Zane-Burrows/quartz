@@ -4,48 +4,30 @@ tags:
 ---
 > collaboration - the process of two or more people sharing knowledge to create something
 
-### I'm [[chase a feeling|chasing two feelings]]: inspired and awe
-
-- Inspired - Learning the backstory of successful collaboration
-- Awe - Witnessing a community in harmony
+In my ideal Tuesday, I hope to pursue collaboration with my loved ones, such as through volunteering together. When I [[chase a feeling]] with others, I am looking for two: inspired and awe.
 
 ### Inspiration is the spark, awe is the fire
 
-Inspiration is lighting the spark of the fire. Awe is looking upon the fire with pride.
+I feel inspired when I learn the backstory of a successful collaboration. One person's story inspires the next, as in [Steal Like an Artist](https://austinkleon.com/steal/) by Austin Kleon.
 
-- Inspired - the spark
-- Awe - the fire
-
-One person's story inspires the next - [Steal Like an Artist](https://austinkleon.com/steal/) by Austin Kleon
+I feel awe when I witness a community in harmony. Inspiration is lighting the spark of the fire. Awe is looking upon the fire with pride.
 
 ### I listen before I build
 
-Explore the needs of the people
+When I entered my new religious community, I wanted to be respectful of its culture before officially joining myself.
 
-1. Observe - Act like a fly on the wall before making changes
-2. Converse - Once I notice, have meaningful conversations and ask open-ended questions
-3. Gather - Build a knowledge base of what people actually need
-4. Focus - Determine three pain points
+I like to start as a fly on the wall. Once I notice something, I have meaningful conversations and ask open-ended questions. Only then do I choose what to focus on.
 
-### I listened for years before I took a lead
+### In my career I work in depth, in my community I work in breadth
 
-I listened before building when I entered my new religious community. I aimed to be respectful of its culture before officially joining myself. I wanted to take on the responsibility with full understanding.
+In my career as a therapist, I collaborate directly with the people I am serving. I work in depth with a few people, and I aim to build up their strengths while acknowledging the past.
 
-I aim to be a leader, to make decisions. However, I spent years in text study and learning melodies before feeling confident to take a lead. My childhood best friend encouraged me to take up cautious space with my opinions.
-
-I felt welcomed, but [[Access points in my religious community|one trip]] was transformative in my desire to bring my musical skills to help the community.
-
-Now that I am officially in the community, I feel free to take up space. I have spent more than half a decade learning and absorbing.
-
-### I work in depth as a therapist, in breadth in my community
-
-- Therapist - Working in depth with a few people
-- Religious community - Working in breadth, creating meaning for several people
+In my religious community, I work alongside fellow leaders to serve the community through learning and prayer. I spent years in text study and learning melodies before feeling confident to take a lead. Then [[Access points in my religious community|one trip]] was transformative in my desire to bring my musical skills to help the community.
 
 ### What I learned
 
 I listen before I build. When I observe first, I can learn what people actually need.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> The next time you are in a group, watch before you offer anything. What do people seem to need?
+> How do you feel about working with the people you love?

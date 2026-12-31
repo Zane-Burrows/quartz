@@ -28,6 +28,6 @@ This relationship is one way I am [[In Pursuit of Interdependence]].
 
 My parents saw a strength in me and helped me grow into it. I feel free to explore because I have a safe base to return to.
 
-> [!journal] A small step
+> [!journal] I'm curious
 >
-> Who gave you a steady place to grow? Thank them for one small thing you remember.
+> How did the people around you help you grow?
