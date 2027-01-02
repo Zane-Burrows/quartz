@@ -20,6 +20,7 @@ stages:
     - Lowering the Barrier
     - Nourish my body
     - Repairing the World
+    - Rest my mind
     - Safe to Be Vulnerable
     - Same Values, Different Pace
     - Trusted to Question
@@ -47,6 +48,7 @@ revisited:
   Lowering the Barrier: 1
   Nourish my body: 0
   Repairing the World: 2
+  Rest my mind: 0
   Safe to Be Vulnerable: 2
   Same Values, Different Pace: 1
   Trusted to Question: 1
