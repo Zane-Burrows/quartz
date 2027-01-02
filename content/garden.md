@@ -9,6 +9,7 @@ stages:
     - Around the Dinner Table
     - chase a feeling
     - Dancing and Singing Together
+    - Fearless in Worthy Causes
     - Fearless with Words
     - flow
     - In Pursuit of Collaboration
@@ -17,6 +18,7 @@ stages:
     - Inspired by Her
     - Learn about another with curiosity through open-ended questions
     - Lowering the Barrier
+    - Nourish my body
     - Repairing the World
     - Safe to Be Vulnerable
     - Same Values, Different Pace
@@ -33,6 +35,7 @@ revisited:
   build out routine: 5
   chase a feeling: 4
   Dancing and Singing Together: 3
+  Fearless in Worthy Causes: 0
   Fearless with Words: 1
   flow: 2
   Friends as Foundation: 6
@@ -42,6 +45,7 @@ revisited:
   Inspired by Her: 2
   Learn about another with curiosity through open-ended questions: 3
   Lowering the Barrier: 1
+  Nourish my body: 0
   Repairing the World: 2
   Safe to Be Vulnerable: 2
   Same Values, Different Pace: 1
