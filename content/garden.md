@@ -18,6 +18,7 @@ stages:
     - Inspired by Her
     - Learn about another with curiosity through open-ended questions
     - Lowering the Barrier
+    - Move my body
     - Nourish my body
     - Repairing the World
     - Rest my mind
@@ -46,6 +47,7 @@ revisited:
   Inspired by Her: 2
   Learn about another with curiosity through open-ended questions: 3
   Lowering the Barrier: 1
+  Move my body: 0
   Nourish my body: 0
   Repairing the World: 2
   Rest my mind: 0
