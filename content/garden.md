@@ -44,7 +44,7 @@ revisited:
   flow: 2
   Friends as Foundation: 6
   In Pursuit of Collaboration: 3
-  In Pursuit of Flow: 2
+  In Pursuit of Flow: 3
   In Pursuit of Interdependence: 3
   Inspired by Her: 2
   Learn about another with curiosity through open-ended questions: 3
