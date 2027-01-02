@@ -7,6 +7,7 @@ stages:
   high noon:
     - Access points in my religious community
     - Around the Dinner Table
+    - Challenge my mind
     - chase a feeling
     - Dancing and Singing Together
     - Fearless in Worthy Causes
@@ -35,6 +36,7 @@ revisited:
   Access points in my religious community: 3
   Around the Dinner Table: 1
   build out routine: 5
+  Challenge my mind: 0
   chase a feeling: 4
   Dancing and Singing Together: 3
   Fearless in Worthy Causes: 0
